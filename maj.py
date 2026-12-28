@@ -195,6 +195,94 @@ def analyse(dom, ext, nom_dom, nom_ext, passe):
     return lignes
 
 
+SPORTS = {"PL": "soccer_epl", "PD": "soccer_spain_la_liga",
+          "BL1": "soccer_germany_bundesliga", "SA": "soccer_italy_serie_a",
+          "FL1": "soccer_france_ligue_one"}
+
+
+def nom_cotes(nom):
+    """Nom d'équipe tel que l'écrit The Odds API -> nom utilisé par le modèle."""
+    s = unicodedata.normalize("NFKD", nom or "").encode("ascii", "ignore").decode().lower()
+    for mot, correct in (("inter milan", "Inter"), ("rennes", "Rennes"), ("lyon", "Lyon")):
+        if mot in s:
+            return correct
+    return trouver(nom)
+
+
+def extraire(evenement):
+    """Cotes 1xBet d'un match : 1, N, 2 et plus / moins de 2,5 buts."""
+    c = {}
+    for livre in evenement.get("bookmakers", []):
+        if livre.get("key") != "onexbet":
+            continue
+        for marche in livre.get("markets", []):
+            for o in marche.get("outcomes", []):
+                if marche.get("key") == "h2h":
+                    nom = o.get("name")
+                    cle = ("1" if nom == evenement.get("home_team") else
+                           "2" if nom == evenement.get("away_team") else
+                           "N" if nom == "Draw" else None)
+                elif marche.get("key") == "totals" and o.get("point") == 2.5:
+                    cle = {"Over": "plus", "Under": "moins"}.get(o.get("name"))
+                else:
+                    cle = None
+                if cle:
+                    c[cle] = o.get("price")
+            c["maj"] = (marche.get("last_update") or c.get("maj")
+                        or livre.get("last_update") or "")
+    return c if "1" in c else None
+
+
+def telecharger_cotes(sport, cle):
+    url = (f"https://api.the-odds-api.com/v4/sports/{sport}/odds?apiKey={cle}"
+           "&bookmakers=onexbet&markets=h2h,totals&oddsFormat=decimal")
+    with urlopen(Request(url), timeout=40) as r:
+        print("Crédits de cotes restants :", r.headers.get("x-requests-remaining"))
+        return json.loads(r.read())
+
+
+def ajouter_cotes(matchs, ancien, maintenant):
+    """Ajoute les cotes. Une panne ici ne bloque jamais le reste de la mise à jour."""
+    cle = os.environ.get("ODDS_KEY", "").strip()
+    anciennes = {m["id"]: m["cotes"] for m in ancien.get("matchs", []) if m.get("cotes")}
+    lus = dict(ancien.get("cotes_maj", {}))
+    info = dict(ancien.get("cotes_info", {}))
+    for ligue, sport in SPORTS.items():
+        liste = [m for m in matchs if m["ligue"] == ligue]
+        for m in liste:
+            if m["id"] in anciennes:
+                m["cotes"] = anciennes[m["id"]]
+        # crédits limités : seulement si un match approche, et toutes les 11 h au plus
+        proche = any(date_iso(m["date"]) <= maintenant + timedelta(hours=60) for m in liste)
+        recent = ligue in lus and maintenant - date_iso(lus[ligue]) < timedelta(hours=11)
+        if not cle or not proche or recent:
+            continue
+        try:
+            evenements = telecharger_cotes(sport, cle)
+        except Exception as e:  # jamais l'adresse dans le journal : elle contient la clé
+            info[ligue] = f"erreur {getattr(e, 'code', type(e).__name__)}"
+            print("Cotes indisponibles", ligue, info[ligue])
+            continue
+        lus[ligue] = maintenant.strftime("%Y-%m-%dT%H:%M:%SZ")
+        trouves = 0
+        for e in evenements:
+            c = extraire(e)
+            dom, ext = nom_cotes(e.get("home_team")), nom_cotes(e.get("away_team"))
+            if not c or not dom or not ext:
+                continue
+            for m in liste:
+                if (m["_dom"] == dom and m["_ext"] == ext and abs(
+                        date_iso(m["date"]) - date_iso(e["commence_time"])) < timedelta(days=2)):
+                    m["cotes"] = c
+                    trouves += 1
+        info[ligue] = f"{trouves} match(s) avec cotes sur {len(evenements)} reçus"
+        print("Cotes", ligue, ":", info[ligue])
+    for m in matchs:
+        m.pop("_dom", None)
+        m.pop("_ext", None)
+    return lus, info
+
+
 def date_iso(texte):
     return datetime.fromisoformat(texte.replace("Z", "+00:00"))
 
@@ -257,7 +345,7 @@ def main():
             histo[str(m["id"])] = {
                 "date": m["utcDate"], "ligue": ligue, "dom": nom_court(dom),
                 "ext": nom_court(ext), "p": p}
-        matchs.append({"id": m["id"], "date": m["utcDate"], "ligue": ligue,
+        matchs.append({"_dom": cd, "_ext": ce, "id": m["id"], "date": m["utcDate"], "ligue": ligue,
                        "dom": nom_court(dom), "ext": nom_court(ext),
                        "ld": logo(dom), "le": logo(ext), "p": p,
                        "analyse": analyse(cd, ce, nom_court(dom), nom_court(ext),
@@ -268,10 +356,14 @@ def main():
     resultats = sorted((h for h in histo.values() if "score" in h),
                        key=lambda h: h["date"], reverse=True)[:80]
     matchs.sort(key=lambda m: m["date"])
+    sortie = Path("donnees.json")
+    ancien = json.loads(sortie.read_text()) if sortie.exists() else {}
+    cotes_maj, cotes_info = ajouter_cotes(matchs, ancien, maintenant)
     fichier.write_text(json.dumps(histo, ensure_ascii=False, indent=1))
     Path("donnees.json").write_text(json.dumps(
         {"maj": maintenant.strftime("%Y-%m-%dT%H:%M:%SZ"), "matchs": matchs,
-         "resultats": resultats}, ensure_ascii=False))
+         "resultats": resultats, "cotes_maj": cotes_maj, "cotes_info": cotes_info},
+        ensure_ascii=False))
     print(f"{len(matchs)} matchs, {len(resultats)} résultats")
 
 
