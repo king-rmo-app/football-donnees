@@ -62,6 +62,13 @@ def saisons(jour):
     return [f"{a % 100:02d}{(a + 1) % 100:02d}" for a in range(debut - 4, debut + 1)]
 
 
+def entier(texte):
+    try:
+        return int(texte)
+    except (TypeError, ValueError):
+        return None
+
+
 def charger(code, jour):
     matchs = []
     for saison in saisons(jour):
@@ -74,24 +81,37 @@ def charger(code, jour):
             fmt = "%d/%m/%Y" if len(r["Date"]) == 10 else "%d/%m/%y"
             matchs.append({"date": datetime.strptime(r["Date"], fmt),
                            "dom": r["HomeTeam"], "ext": r["AwayTeam"],
-                           "bd": int(r["FTHG"]), "be": int(r["FTAG"])})
+                           "bd": int(r["FTHG"]), "be": int(r["FTAG"]),
+                           "td": entier(r.get("HST")), "te": entier(r.get("AST"))})
     return sorted(matchs, key=lambda m: m["date"])
 
 
 def forces(passe, jour):
+    """Chaque match compte pour moitié avec ses buts, pour moitié avec ses tirs cadrés."""
     poids = [0.5 ** ((jour - m["date"]).days / 300) for m in passe]
     total = sum(poids)
-    moy_d = sum(p * m["bd"] for p, m in zip(poids, passe)) / total
-    moy_e = sum(p * m["be"] for p, m in zip(poids, passe)) / total
+    buts = sum(w * (m["bd"] + m["be"]) for w, m in zip(poids, passe))
+    tirs = sum(w * (m["td"] + m["te"]) for w, m in zip(poids, passe)
+               if m["td"] is not None and m["te"] is not None)
+    conversion = buts / tirs if tirs else 0
+    valeurs = []
+    for m in passe:
+        d, e = m["bd"], m["be"]
+        if conversion and m["td"] is not None and m["te"] is not None:
+            d = 0.5 * d + 0.5 * m["td"] * conversion
+            e = 0.5 * e + 0.5 * m["te"] * conversion
+        valeurs.append((d, e))
+    moy_d = sum(w * v[0] for w, v in zip(poids, valeurs)) / total
+    moy_e = sum(w * v[1] for w, v in zip(poids, valeurs)) / total
     eq = {}
-    for p, m in zip(poids, passe):
+    for p, m, (bd, be) in zip(poids, passe, valeurs):
         d = eq.setdefault(m["dom"], [0, 0, 0])
         e = eq.setdefault(m["ext"], [0, 0, 0])
-        d[0] += p * m["bd"] / moy_d
-        d[1] += p * m["be"] / moy_e
+        d[0] += p * bd / moy_d
+        d[1] += p * be / moy_e
         d[2] += p
-        e[0] += p * m["be"] / moy_e
-        e[1] += p * m["bd"] / moy_d
+        e[0] += p * be / moy_e
+        e[1] += p * bd / moy_d
         e[2] += p
     notes = {n: ((a + 5) / (t + 5), (b + 5) / (t + 5))
              for n, (a, b, t) in eq.items()}
@@ -122,6 +142,57 @@ def forme(equipe, passe):
         if len(liste) == 5:
             break
     return liste
+
+
+def virgule(x):
+    return f"{x:.1f}".replace(".", ",")
+
+
+def derniers(equipe, passe, nombre, lieu=None):
+    """(buts pour, buts contre, tirs pour, tirs contre), du plus récent au plus ancien."""
+    liste = []
+    for m in reversed(passe):
+        if m["dom"] == equipe and lieu in (None, "dom"):
+            liste.append((m["bd"], m["be"], m["td"], m["te"]))
+        elif m["ext"] == equipe and lieu in (None, "ext"):
+            liste.append((m["be"], m["bd"], m["te"], m["td"]))
+        if len(liste) == nombre:
+            break
+    return liste
+
+
+def bilan(liste):
+    v = sum(x[0] > x[1] for x in liste)
+    n = sum(x[0] == x[1] for x in liste)
+    return f"{v} V, {n} N, {len(liste) - v - n} D"
+
+
+def analyse(dom, ext, nom_dom, nom_ext, passe):
+    lignes = []
+    for equipe, nom in ((dom, nom_dom), (ext, nom_ext)):
+        l = derniers(equipe, passe, 5)
+        if l:
+            lignes.append(f"{nom}, {len(l)} derniers matchs : {bilan(l)}, "
+                          f"buts {sum(x[0] for x in l)}-{sum(x[1] for x in l)}")
+    for equipe, nom, lieu, mot in ((dom, nom_dom, "dom", "à domicile"),
+                                   (ext, nom_ext, "ext", "à l'extérieur")):
+        l = derniers(equipe, passe, 10, lieu)
+        if l:
+            lignes.append(f"{nom} {mot} ({len(l)} derniers) : {bilan(l)}, "
+                          f"{virgule(sum(x[0] for x in l) / len(l))} but(s) marqué(s) et "
+                          f"{virgule(sum(x[1] for x in l) / len(l))} encaissé(s) par match")
+    for equipe, nom in ((dom, nom_dom), (ext, nom_ext)):
+        l = [x for x in derniers(equipe, passe, 6) if x[2] is not None and x[3] is not None]
+        if l:
+            lignes.append(f"{nom}, tirs cadrés : {virgule(sum(x[2] for x in l) / len(l))} "
+                          f"pour, {virgule(sum(x[3] for x in l) / len(l))} contre par match")
+    face = [m for m in reversed(passe) if {m["dom"], m["ext"]} == {dom, ext}][:5]
+    if face:
+        a = sum((m["bd"] - m["be"]) * (1 if m["dom"] == dom else -1) > 0 for m in face)
+        n = sum(m["bd"] == m["be"] for m in face)
+        lignes.append(f"Face à face ({len(face)} derniers) : {nom_dom} {a} victoire(s), "
+                      f"{n} nul(s), {nom_ext} {len(face) - a - n} victoire(s)")
+    return lignes
 
 
 def date_iso(texte):
@@ -183,12 +254,14 @@ def main():
         p = None
         if ligue in modeles and cd in modeles[ligue][2] and ce in modeles[ligue][2]:
             p = predire(cd, ce, *modeles[ligue])
-            histo.setdefault(str(m["id"]), {
+            histo[str(m["id"])] = {
                 "date": m["utcDate"], "ligue": ligue, "dom": nom_court(dom),
-                "ext": nom_court(ext), "p": p})
+                "ext": nom_court(ext), "p": p}
         matchs.append({"id": m["id"], "date": m["utcDate"], "ligue": ligue,
                        "dom": nom_court(dom), "ext": nom_court(ext),
                        "ld": logo(dom), "le": logo(ext), "p": p,
+                       "analyse": analyse(cd, ce, nom_court(dom), nom_court(ext),
+                                          passes[ligue]) if p else [],
                        "fd": forme(cd, tout) if cd else [],
                        "fe": forme(ce, tout) if ce else []})
 
