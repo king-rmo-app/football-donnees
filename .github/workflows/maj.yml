@@ -13,6 +13,7 @@ jobs:
       - run: python3 maj.py
         env:
           FOOTBALL_TOKEN: ${{ secrets.FOOTBALL_TOKEN }}
+          ODDS_KEY: ${{ secrets.ODDS_KEY }}
       - run: |
           git config user.name "robot"
           git config user.email "robot@users.noreply.github.com"
