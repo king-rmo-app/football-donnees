@@ -69,6 +69,18 @@ def entier(texte):
         return None
 
 
+def paire(r, a, b):
+    x, y = entier(r.get(a)), entier(r.get(b))
+    return None if x is None or y is None else (x, y)
+
+
+def cartons(r):
+    jaunes = paire(r, "HY", "AY")
+    if jaunes is None:
+        return None
+    return (jaunes[0] + (entier(r.get("HR")) or 0), jaunes[1] + (entier(r.get("AR")) or 0))
+
+
 def charger(code, jour):
     matchs = []
     for saison in saisons(jour):
@@ -82,7 +94,9 @@ def charger(code, jour):
             matchs.append({"date": datetime.strptime(r["Date"], fmt),
                            "dom": r["HomeTeam"], "ext": r["AwayTeam"],
                            "bd": int(r["FTHG"]), "be": int(r["FTAG"]),
-                           "td": entier(r.get("HST")), "te": entier(r.get("AST"))})
+                           "td": entier(r.get("HST")), "te": entier(r.get("AST")),
+                           "mt": paire(r, "HTHG", "HTAG"), "co": paire(r, "HC", "AC"),
+                           "ca": cartons(r)})
     return sorted(matchs, key=lambda m: m["date"])
 
 
@@ -128,6 +142,84 @@ def predire(dom, ext, moy_d, moy_e, notes):
         for j in range(11):
             p[0 if i > j else 1 if i == j else 2] += poisson(i, ld) * poisson(j, le)
     return [round(x / sum(p), 4) for x in p]
+
+
+def forces_stat(passe, jour, stat):
+    passe = [m for m in passe if m[stat] is not None]
+    poids = [0.5 ** ((jour - m["date"]).days / 300) for m in passe]
+    total = sum(poids)
+    moy_d = sum(w * m[stat][0] for w, m in zip(poids, passe)) / total
+    moy_e = sum(w * m[stat][1] for w, m in zip(poids, passe)) / total
+    eq = {}
+    for w, m in zip(poids, passe):
+        d = eq.setdefault(m["dom"], [0, 0, 0])
+        e = eq.setdefault(m["ext"], [0, 0, 0])
+        d[0] += w * m[stat][0] / moy_d
+        d[1] += w * m[stat][1] / moy_e
+        d[2] += w
+        e[0] += w * m[stat][1] / moy_e
+        e[1] += w * m[stat][0] / moy_d
+        e[2] += w
+    return moy_d, moy_e, {n: ((a + 5) / (t + 5), (b + 5) / (t + 5))
+                          for n, (a, b, t) in eq.items()}
+
+
+def attendus(dom, ext, modele):
+    moy_d, moy_e, notes = modele
+    if dom not in notes or ext not in notes:
+        return None
+    return (moy_d * notes[dom][0] * notes[ext][1], moy_e * notes[ext][0] * notes[dom][1])
+
+
+def grille(ld, le):
+    def poisson(k, m):
+        return exp(-m) * m ** k / factorial(k)
+    g = {(i, j): poisson(i, ld) * poisson(j, le) for i in range(11) for j in range(11)}
+    total = sum(g.values())
+    return {score: v / total for score, v in g.items()}
+
+
+def plus_de(seuil, moyenne):
+    return 1 - sum(exp(-moyenne) * moyenne ** k / factorial(k) for k in range(int(seuil) + 1))
+
+
+def ligne(marche, choix, proba, code=""):
+    return {"m": marche, "n": choix, "pc": round(proba, 4), "c": 0, "e": False, "k": code}
+
+
+def previsions(cd, ce, dom, ext, p, modele, stats):
+    """Les neuf prévisions d'un match, chacune avec sa probabilité."""
+    g = grille(*attendus(cd, ce, modele))
+    total = lambda test: sum(v for (i, j), v in g.items() if test(i, j))
+    noms = [f"Victoire {dom} (1)", "Match nul (N)", f"Victoire {ext} (2)"]
+    i = p.index(max(p))
+    doubles = [(p[0] + p[1], f"{dom} ou nul (1X)", "1X"), (p[1] + p[2], f"{ext} ou nul (X2)", "X2"),
+               (p[0] + p[2], "Pas de match nul (12)", "12")]
+    dc = max(doubles)
+    deux = total(lambda a, b: a > 0 and b > 0)
+    score = max(g, key=g.get)
+    liste = [ligne("Résultat 1X2", noms[i], p[i], ["1", "N", "2"][i]),
+             ligne("Double chance", dc[1], dc[0], dc[2]),
+             ligne("Plus de buts", "Plus de 2,5 buts", total(lambda a, b: a + b >= 3), "O25"),
+             ligne("Moins de buts", "Moins de 3,5 buts", total(lambda a, b: a + b <= 3), "U35"),
+             ligne("Les deux équipes marquent", "Oui" if deux >= 0.5 else "Non",
+                   max(deux, 1 - deux), "BY" if deux >= 0.5 else "BN"),
+             ligne("Score exact", f"{score[0]} - {score[1]}", g[score])]
+    mt = attendus(cd, ce, stats["mt"])
+    if mt:
+        h = grille(*mt)
+        q = [sum(v for (a, b), v in h.items() if a > b), sum(v for (a, b), v in h.items() if a == b),
+             sum(v for (a, b), v in h.items() if a < b)]
+        k = q.index(max(q))
+        liste.append(ligne("Mi-temps", [f"{dom} mène", "Égalité", f"{ext} mène"][k], q[k]))
+    for stat, seuil, marche, mot in (("co", 9.5, "Corners", "corners"),
+                                     ("ca", 3.5, "Cartons", "cartons")):
+        x = attendus(cd, ce, stats[stat])
+        if x:
+            q = plus_de(seuil, x[0] + x[1])
+            liste.append(ligne(marche, ("Plus de " if q >= 0.5 else "Moins de ")
+                               + f"{virgule(seuil)} {mot}", max(q, 1 - q)))
+    return liste
 
 
 def forme(equipe, passe):
@@ -210,77 +302,135 @@ def nom_cotes(nom):
 
 
 def extraire(evenement):
-    """Cotes 1xBet d'un match : 1, N, 2 et plus / moins de 2,5 buts."""
+    """Cotes 1xBet d'un match, tous marchés reçus confondus."""
     c = {}
+    dom, ext = evenement.get("home_team", ""), evenement.get("away_team", "")
     for livre in evenement.get("bookmakers", []):
         if livre.get("key") != "onexbet":
             continue
         for marche in livre.get("markets", []):
             for o in marche.get("outcomes", []):
-                if marche.get("key") == "h2h":
-                    nom = o.get("name")
-                    cle = ("1" if nom == evenement.get("home_team") else
-                           "2" if nom == evenement.get("away_team") else
-                           "N" if nom == "Draw" else None)
-                elif marche.get("key") == "totals" and o.get("point") == 2.5:
-                    cle = {"Over": "plus", "Under": "moins"}.get(o.get("name"))
-                else:
-                    cle = None
+                nom, point, genre = o.get("name", ""), o.get("point"), marche.get("key")
+                cle = None
+                if genre == "h2h":
+                    cle = "1" if nom == dom else "2" if nom == ext else "N" if nom == "Draw" else None
+                elif genre == "double_chance":
+                    avec_nul = "draw" in nom.lower()
+                    cle = ("1X" if avec_nul and dom in nom else "X2" if avec_nul and ext in nom
+                           else "12" if dom in nom and ext in nom else None)
+                elif genre == "btts":
+                    cle = {"Yes": "BY", "No": "BN"}.get(nom)
+                elif genre in ("totals", "alternate_totals"):
+                    cle = {("Over", 2.5): "O25", ("Under", 3.5): "U35"}.get((nom, point))
                 if cle:
                     c[cle] = o.get("price")
             c["maj"] = (marche.get("last_update") or c.get("maj")
                         or livre.get("last_update") or "")
-    return c if "1" in c else None
+    return c
 
 
-def telecharger_cotes(sport, cle):
-    url = (f"https://api.the-odds-api.com/v4/sports/{sport}/odds?apiKey={cle}"
-           "&bookmakers=onexbet&markets=h2h,totals&oddsFormat=decimal")
+def lire_cotes(chemin, cle, marches=None):
+    """Renvoie (données, crédits restants). L'adresse contient la clé : ne jamais l'afficher."""
+    url = f"https://api.the-odds-api.com/v4/sports/{chemin}/odds?apiKey={cle}&bookmakers=onexbet"
+    url += f"&markets={marches}&oddsFormat=decimal"
     with urlopen(Request(url), timeout=40) as r:
-        print("Crédits de cotes restants :", r.headers.get("x-requests-remaining"))
-        return json.loads(r.read())
+        reste = r.headers.get("x-requests-remaining")
+        return json.loads(r.read()), int(float(reste)) if reste else None
 
 
 def ajouter_cotes(matchs, ancien, maintenant):
-    """Ajoute les cotes. Une panne ici ne bloque jamais le reste de la mise à jour."""
+    """Formule gratuite : 1, N, 2 partout ; les autres cotes pour la Premier League et la Liga.
+    Une panne ici ne bloque jamais le reste de la mise à jour."""
     cle = os.environ.get("ODDS_KEY", "").strip()
     anciennes = {m["id"]: m["cotes"] for m in ancien.get("matchs", []) if m.get("cotes")}
-    lus = dict(ancien.get("cotes_maj", {}))
+    lus = dict(ancien.get("cotes_lues", {}))
     info = dict(ancien.get("cotes_info", {}))
+    reste = None
+
+    def dans(m, heures):
+        return date_iso(m["date"]) <= maintenant + timedelta(hours=heures)
+
+    for m in matchs:
+        if m["id"] in anciennes:
+            m["cotes"] = dict(anciennes[m["id"]])
     for ligue, sport in SPORTS.items():
         liste = [m for m in matchs if m["ligue"] == ligue]
-        for m in liste:
-            if m["id"] in anciennes:
-                m["cotes"] = anciennes[m["id"]]
-        # crédits limités : seulement si un match approche, et toutes les 11 h au plus
-        proche = any(date_iso(m["date"]) <= maintenant + timedelta(hours=60) for m in liste)
-        recent = ligue in lus and maintenant - date_iso(lus[ligue]) < timedelta(hours=11)
-        if not cle or not proche or recent:
-            continue
-        try:
-            evenements = telecharger_cotes(sport, cle)
-        except Exception as e:  # jamais l'adresse dans le journal : elle contient la clé
-            info[ligue] = f"erreur {getattr(e, 'code', type(e).__name__)}"
-            print("Cotes indisponibles", ligue, info[ligue])
-            continue
-        lus[ligue] = maintenant.strftime("%Y-%m-%dT%H:%M:%SZ")
-        trouves = 0
-        for e in evenements:
-            c = extraire(e)
-            dom, ext = nom_cotes(e.get("home_team")), nom_cotes(e.get("away_team"))
-            if not c or not dom or not ext:
+        recent = ligue in lus and maintenant - date_iso(lus[ligue]) < timedelta(hours=20)
+        if cle and not recent and any(dans(m, 36) for m in liste):
+            try:
+                evenements, reste = lire_cotes(sport, cle, "h2h")
+            except Exception as e:
+                info[ligue] = f"erreur {getattr(e, 'code', type(e).__name__)}"
+                print("Cotes indisponibles", ligue, info[ligue])
                 continue
-            for m in liste:
-                if (m["_dom"] == dom and m["_ext"] == ext and abs(
-                        date_iso(m["date"]) - date_iso(e["commence_time"])) < timedelta(days=2)):
-                    m["cotes"] = c
-                    trouves += 1
-        info[ligue] = f"{trouves} match(s) avec cotes sur {len(evenements)} reçus"
-        print("Cotes", ligue, ":", info[ligue])
+            lus[ligue] = maintenant.strftime("%Y-%m-%dT%H:%M:%SZ")
+            trouves = 0
+            for e in evenements:
+                c = extraire(e)
+                dom, ext = nom_cotes(e.get("home_team")), nom_cotes(e.get("away_team"))
+                if "1" not in c or not dom or not ext:
+                    continue
+                c["id"] = e.get("id")
+                for m in liste:
+                    if (m["_dom"] == dom and m["_ext"] == ext and abs(date_iso(m["date"])
+                            - date_iso(e["commence_time"])) < timedelta(days=2)):
+                        m["cotes"] = {**m.get("cotes", {}), **c}
+                        trouves += 1
+            info[ligue] = f"{trouves} match(s) avec cotes sur {len(evenements)} reçus"
+            print("Cotes", ligue, ":", info[ligue])
+        if ligue not in ("PL", "PD") or not cle:
+            continue
+        for m in liste:
+            c = m.get("cotes", {})
+            if not dans(m, 30) or not c.get("id") or c.get("x") or (reste is not None and reste < 40):
+                continue
+            try:
+                d, reste = lire_cotes(f"{sport}/events/{c['id']}", cle,
+                                      "double_chance,btts,alternate_totals")
+            except Exception as e:
+                info[ligue + " détails"] = f"erreur {getattr(e, 'code', type(e).__name__)}"
+                continue
+            details = extraire(d)
+            if len(details) > 1:
+                m["cotes"] = {**c, **details, "x": True}
+                info[ligue + " détails"] = "reçus"
+    if reste is not None:
+        info["credits"] = reste
+        print("Crédits de cotes restants :", reste)
+    return lus, info
+
+
+def finir(matchs, histo):
+    """Pose les cotes sur les prévisions et choisit le favori."""
     for m in matchs:
         m.pop("_dom", None)
         m.pop("_ext", None)
-    return lus, info
+        liste = m.get("choix")
+        if not liste:
+            continue
+        c = m.get("cotes", {})
+        for x in liste:
+            k = x["k"]
+            x["c"] = c.get(k, 0)
+            if not x["c"] and len(k) == 2 and k in ("1X", "X2", "12"):
+                u = c.get("2" if k == "X2" else "1")
+                v = c.get("2" if k == "12" else "N")
+                if u and v:  # double chance estimée à partir de 1, N, 2
+                    x["c"], x["e"] = round(1 / (1 / u + 1 / v), 2), True
+        possibles = [x for x in liste if x["k"] and x["c"] >= 1.30]
+        if possibles:
+            fav = max(possibles, key=lambda x: x["pc"])
+        else:  # pas encore de cote : victoire à 60 % ou plus, sinon double chance
+            fav = liste[0] if liste[0]["pc"] >= 0.6 and liste[0]["k"] in ("1", "2") else liste[1]
+        m["fav"] = fav
+        if str(m["id"]) in histo:
+            histo[str(m["id"])]["fav"] = {"k": fav["k"], "n": fav["n"]}
+
+
+def reussi(code, dom, ext):
+    return {"1": dom > ext, "N": dom == ext, "2": dom < ext, "1X": dom >= ext, "X2": dom <= ext,
+            "12": dom != ext, "O25": dom + ext >= 3, "U35": dom + ext <= 3,
+            "BY": dom > 0 and ext > 0, "BN": dom == 0 or ext == 0}[code]
 
 
 def date_iso(texte):
@@ -318,9 +468,11 @@ def main():
                                         "p": [float(x) for x in r[6:9]]})
 
     passes = {ligue: charger(code, jour) for ligue, code in CODES.items()}
-    modeles = {}
+    modeles, stats = {}, {}
     for ligue, passe in passes.items():
         modeles[ligue] = forces(passe, maintenant.replace(tzinfo=None))
+        stats[ligue] = {s: forces_stat(passe, maintenant.replace(tzinfo=None), s)
+                        for s in ("mt", "co", "ca")}
     tout = [m for passe in passes.values() for m in passe]
     tout.sort(key=lambda m: m["date"])
 
@@ -331,6 +483,8 @@ def main():
             reel = 0 if but["home"] > but["away"] else 1 if but["home"] == but["away"] else 2
             h["score"] = f"{but['home']} - {but['away']}"
             h["ok"] = h["p"].index(max(h["p"])) == reel
+            if h.get("fav"):
+                h["fav_ok"] = reussi(h["fav"]["k"], but["home"], but["away"])
 
     matchs = []
     for m in api(jour, jour + timedelta(days=9)):
@@ -352,6 +506,9 @@ def main():
                                           passes[ligue]) if p else [],
                        "fd": forme(cd, tout) if cd else [],
                        "fe": forme(ce, tout) if ce else []})
+        if p:
+            matchs[-1]["choix"] = previsions(cd, ce, nom_court(dom), nom_court(ext), p,
+                                             modeles[ligue], stats[ligue])
 
     resultats = sorted((h for h in histo.values() if "score" in h),
                        key=lambda h: h["date"], reverse=True)[:80]
@@ -359,10 +516,11 @@ def main():
     sortie = Path("donnees.json")
     ancien = json.loads(sortie.read_text()) if sortie.exists() else {}
     cotes_maj, cotes_info = ajouter_cotes(matchs, ancien, maintenant)
+    finir(matchs, histo)
     fichier.write_text(json.dumps(histo, ensure_ascii=False, indent=1))
     Path("donnees.json").write_text(json.dumps(
         {"maj": maintenant.strftime("%Y-%m-%dT%H:%M:%SZ"), "matchs": matchs,
-         "resultats": resultats, "cotes_maj": cotes_maj, "cotes_info": cotes_info},
+         "resultats": resultats, "cotes_lues": cotes_maj, "cotes_info": cotes_info},
         ensure_ascii=False))
     print(f"{len(matchs)} matchs, {len(resultats)} résultats")
 
