@@ -263,7 +263,8 @@ def approfondie(cd, ce, nom_dom, nom_ext, passe, jour, ld, le, p, fige):
         if se[2] >= 1.6:
             phrases.append(f"{nom_ext} encaisse souvent.")
     i = p.index(max(p))
-    phrases.append("Notre calcul donne l'avantage à " + (nom_dom if i == 0 else nom_ext)
+    phrases.append("Aucune équipe ne se détache : match indécis." if max(p) < 0.45 else
+                   "Notre calcul donne l'avantage à " + (nom_dom if i == 0 else nom_ext)
                    + "." if i != 1 else "Notre calcul voit surtout un match nul.")
     conf = "Élevée" if max(p) >= 0.6 else "Moyenne" if max(p) >= 0.45 else "Faible"
 
@@ -340,14 +341,15 @@ def previsions(cd, ce, dom, ext, p, modele, stats, x=1):
                (p[0] + p[2], "Pas de match nul (12)", "12")]
     dc = max(doubles)
     deux = total(lambda a, b: a > 0 and b > 0)
-    score = max(g, key=g.get)
+    scores = sorted(g, key=g.get, reverse=True)[:3]
     liste = [ligne("Résultat 1X2", noms[i], p[i], ["1", "N", "2"][i]),
              ligne("Double chance", dc[1], dc[0], dc[2]),
              ligne("Plus de buts", "Plus de 2,5 buts", total(lambda a, b: a + b >= 3), "O25"),
              ligne("Moins de buts", "Moins de 3,5 buts", total(lambda a, b: a + b <= 3), "U35"),
              ligne("Les deux équipes marquent", "Oui" if deux >= 0.5 else "Non",
                    max(deux, 1 - deux), "BY" if deux >= 0.5 else "BN"),
-             ligne("Score exact", f"{score[0]} - {score[1]}", g[score])]
+             ligne("3 scores probables", "  ·  ".join(f"{a}-{b}" for a, b in scores),
+                   sum(g[x] for x in scores))]
     mt = attendus(cd, ce, stats["mt"])
     if mt:
         h = grille(*mt)
@@ -464,7 +466,7 @@ def extraire(evenement):
                 elif genre == "btts":
                     cle = {"Yes": "BY", "No": "BN"}.get(nom)
                 elif genre in ("totals", "alternate_totals"):
-                    cle = {("Over", 2.5): "O25", ("Under", 3.5): "U35"}.get((nom, point))
+                    cle = {("Over", 2.5): "O25", ("Under", 3.5): "U35", ("Under", 2.5): "U25"}.get((nom, point))
                 if cle:
                     c[cle] = o.get("price")
             c["maj"] = (marche.get("last_update") or c.get("maj")
@@ -543,6 +545,16 @@ def ajouter_cotes(matchs, ancien, maintenant):
     return lus, info
 
 
+def corriger(m):
+    """Conseils plus clairs : pas de « Plus » peu probable, pas de vainqueur quand tout est serré."""
+    for x in m["choix"]:
+        if x["k"] == "O25" and x["pc"] < 0.5:
+            x.update(m="Buts (seuil 2,5)", n="Moins de 2,5 buts", k="U25",
+                     pc=round(1 - x["pc"], 4))
+        elif x["m"] == "Résultat 1X2" and max(m["p"]) < 0.45:
+            x.update(n="Match indécis : pas de vainqueur conseillé", k="")
+
+
 def finir(matchs, histo):
     """Pose les cotes sur les prévisions et choisit le favori."""
     for m in matchs:
@@ -551,6 +563,7 @@ def finir(matchs, histo):
         liste = m.get("choix")
         if not liste:
             continue
+        corriger(m)
         c = m.get("cotes", {})
         for x in liste:
             k = x["k"]
@@ -560,11 +573,15 @@ def finir(matchs, histo):
                 v = c.get("2" if k == "12" else "N")
                 if u and v:  # double chance estimée à partir de 1, N, 2
                     x["c"], x["e"] = round(1 / (1 / u + 1 / v), 2), True
-        possibles = [x for x in liste if x["k"] and x["c"] >= 1.30]
+        # « Pas de match nul » n'est plus jamais le favori
+        permis = [x for x in liste if x["k"] not in ("", "12")]
+        possibles = [x for x in permis if x["c"] >= 1.30]
         if possibles:
             fav = max(possibles, key=lambda x: x["pc"])
         else:  # pas encore de cote : victoire à 60 % ou plus, sinon double chance
-            fav = liste[0] if liste[0]["pc"] >= 0.6 and liste[0]["k"] in ("1", "2") else liste[1]
+            fav = (liste[0] if liste[0]["pc"] >= 0.6 and liste[0]["k"] in ("1", "2")
+                   else max((x for x in permis if x["k"] not in ("1", "2", "N")),
+                            key=lambda x: x["pc"]))
         m["fav"] = fav
         if str(m["id"]) in histo:
             histo[str(m["id"])]["fav"] = {"k": fav["k"], "n": fav["n"]}
@@ -573,7 +590,7 @@ def finir(matchs, histo):
 def reussi(code, dom, ext):
     return {"1": dom > ext, "N": dom == ext, "2": dom < ext, "1X": dom >= ext, "X2": dom <= ext,
             "12": dom != ext, "O25": dom + ext >= 3, "U35": dom + ext <= 3,
-            "BY": dom > 0 and ext > 0, "BN": dom == 0 or ext == 0}[code]
+            "U25": dom + ext <= 2, "BY": dom > 0 and ext > 0, "BN": dom == 0 or ext == 0}[code]
 
 
 def date_iso(texte):
@@ -661,8 +678,12 @@ def main():
                        "fe": forme(ce, tout) if ce else []})
         if p:
             matchs[-1]["v"] = 14 if fige else 15
-            matchs[-1]["choix"] = fige["choix"] if fige else previsions(
-                cd, ce, nom_court(dom), nom_court(ext), p, modeles[ligue], stats[ligue], x)
+            neuf = previsions(cd, ce, nom_court(dom), nom_court(ext), p, modeles[ligue],
+                              stats[ligue], x)
+            if fige:   # pourcentages publiés gardés, seule la ligne des scores est remplacée
+                neuf = [neuf[5] if c["m"] in ("Score exact", "3 scores probables") else c
+                        for c in fige["choix"]]
+            matchs[-1]["choix"] = neuf
             ld, le = attendus(cd, ce, modeles[ligue])
             matchs[-1]["a"] = approfondie(cd, ce, nom_court(dom), nom_court(ext), passes[ligue],
                                           maintenant.replace(tzinfo=None), ld * x, le / x, p,
