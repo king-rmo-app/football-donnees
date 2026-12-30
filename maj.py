@@ -96,7 +96,7 @@ def charger(code, jour):
                            "bd": int(r["FTHG"]), "be": int(r["FTAG"]),
                            "td": entier(r.get("HST")), "te": entier(r.get("AST")),
                            "mt": paire(r, "HTHG", "HTAG"), "co": paire(r, "HC", "AC"),
-                           "ca": cartons(r)})
+                           "ca": cartons(r), "sd": entier(r.get("HS")), "se": entier(r.get("AS"))})
     return sorted(matchs, key=lambda m: m["date"])
 
 
@@ -132,11 +132,153 @@ def forces(passe, jour):
     return moy_d, moy_e, notes
 
 
-def predire(dom, ext, moy_d, moy_e, notes):
+GEL = "2027-01-01T00:00:00Z"   # avant cette date, les pronostics déjà publiés ne changent pas
+
+
+def moyenne(liste):
+    return sum(liste) / len(liste) if liste else None
+
+
+class Contexte:
+    """Niveau des adversaires, tous les tirs, confrontations directes (critères testés)."""
+    def __init__(self, tout, poids):
+        self.poids, self.elo, self.tirs, self.duels = poids, {}, {}, {}
+        for m in tout:
+            d, e, diff = m["dom"], m["ext"], m["bd"] - m["be"]
+            r1, r2 = self.elo.get(d, 1500), self.elo.get(e, 1500)
+            attendu = 1 / (1 + 10 ** ((r2 - r1 - 60) / 400))
+            gain = 20 * ((1 if diff > 0 else 0.5 if diff == 0 else 0) - attendu)
+            self.elo[d], self.elo[e] = r1 + gain, r2 - gain
+            if m["sd"] is not None and m["se"] is not None and m["sd"] + m["se"]:
+                part = m["sd"] / (m["sd"] + m["se"])
+                self.tirs.setdefault(d, []).append(part)
+                self.tirs.setdefault(e, []).append(1 - part)
+            self.duels.setdefault(frozenset((d, e)), []).append((d, diff))
+
+    def facteur(self, dom, ext):
+        a, b = moyenne(self.tirs.get(dom, [])[-10:]), moyenne(self.tirs.get(ext, [])[-10:])
+        duels = self.duels.get(frozenset((dom, ext)), [])[-6:]
+        sens = [x if qui == dom else -x for qui, x in duels]
+        valeurs = {"niveau": (self.elo.get(dom, 1500) - self.elo.get(ext, 1500)) / 400,
+                   "directs": sum(sens) / len(sens) if len(sens) >= 3 else 0,
+                   "tirs": 0 if a is None or b is None else (a - b) * 2}
+        total = sum(self.poids.get(k, 0) * v for k, v in valeurs.items())
+        return exp(max(-0.5, min(0.5, total)) / 2)
+
+
+def approfondie(cd, ce, nom_dom, nom_ext, passe, jour, ld, le, p, fige):
+    """La page d'analyse détaillée d'un match."""
+    def matchs_de(equipe, lieu=None, n=10):
+        liste = []
+        for m in reversed(passe):
+            if equipe in (m["dom"], m["ext"]) and (lieu is None or m[lieu] == equipe):
+                chez = m["dom"] == equipe
+                liste.append((m, chez))
+                if len(liste) == n:
+                    break
+        return liste
+
+    def stats(equipe):
+        l = matchs_de(equipe)
+        def val(f):
+            v = [x for x in (f(m, chez) for m, chez in l) if x is not None]
+            return round(moyenne(v), 2) if v else None
+        pour = lambda m, c: m["bd"] if c else m["be"]
+        contre = lambda m, c: m["be"] if c else m["bd"]
+        return [val(lambda m, c: 3 if pour(m, c) > contre(m, c) else 1 if pour(m, c) == contre(m, c) else 0),
+                val(pour), val(contre),
+                val(lambda m, c: m["td"] if c else m["te"]),
+                val(lambda m, c: m["sd"] if c else m["se"]),
+                val(lambda m, c: None if m["co"] is None else m["co"][0 if c else 1]),
+                val(lambda m, c: None if m["ca"] is None else m["ca"][0 if c else 1])]
+
+    sd, se = stats(cd), stats(ce)
+    titres = ["Points par match", "Buts marqués", "Buts encaissés", "Tirs cadrés",
+              "Tous les tirs", "Corners", "Cartons"]
+    comp = [[t, a, b] for t, a, b in zip(titres, sd, se) if a is not None and b is not None]
+
+    def bilan_lieu(equipe, nom, lieu, mot):
+        l = matchs_de(equipe, lieu)
+        res = [(m["bd"] - m["be"]) * (1 if chez else -1) for m, chez in l]
+        return (f"{nom} {mot} ({len(res)} matchs) : {sum(x > 0 for x in res)} V, "
+                f"{sum(x == 0 for x in res)} N, {sum(x < 0 for x in res)} D")
+
+    saison = lambda d: d.year if d.month >= 7 else d.year - 1
+    table = {}
+    for m in passe:
+        if saison(m["date"]) != saison(jour):
+            continue
+        diff = m["bd"] - m["be"]
+        for nom, dd in ((m["dom"], diff), (m["ext"], -diff)):
+            t = table.setdefault(nom, [0, 0, 0])
+            t[0] += 3 if dd > 0 else 1 if dd == 0 else 0
+            t[1] += dd
+            t[2] += 1
+    ordre = sorted(table, key=lambda n: (-table[n][0], -table[n][1]))
+    rang = [f"{nom} : {ordre.index(c) + 1}e, {table[c][0]} points en {table[c][2]} matchs"
+            for c, nom in ((cd, nom_dom), (ce, nom_ext)) if c in table]
+
+    noms = {cd: nom_dom, ce: nom_ext}
+    face = [f"{m['date']:%d/%m/%Y}   {noms[m['dom']]} {m['bd']} - {m['be']} {noms[m['ext']]}"
+            for m in reversed(passe) if {m["dom"], m["ext"]} == {cd, ce}][:5]
+
+    g = grille(ld, le)
+    scores = sorted(g, key=g.get, reverse=True)[:3]
+    scenario = []
+    if not fige:
+        scenario.append(f"Buts attendus : {virgule(ld)} - {virgule(le)}")
+        scenario.append("Scores les plus probables : " + " · ".join(
+            f"{a}-{b} ({round(100 * g[a, b])} %)" for a, b in scores))
+    for c, nom in ((cd, nom_dom), (ce, nom_ext)):
+        l = [m for m, _ in matchs_de(c)]
+        if l:
+            scenario.append(f"{nom} : plus de 2,5 buts dans {sum(m['bd'] + m['be'] >= 3 for m in l)}"
+                            f"/{len(l)} matchs, les deux marquent dans "
+                            f"{sum(m['bd'] > 0 and m['be'] > 0 for m in l)}/{len(l)}")
+
+    vigil = []
+    for c, nom in ((cd, nom_dom), (ce, nom_ext)):
+        dernier = matchs_de(c, n=1)
+        if dernier:
+            repos = (jour - dernier[0][0]["date"]).days
+            if 0 < repos <= 3:
+                vigil.append(f"{nom} : dernier match de championnat il y a {repos} jour(s)")
+        if table.get(c, [0, 0, 0])[2] < 5:
+            vigil.append(f"{nom} : peu de matchs cette saison dans nos données")
+    if max(p) < 0.45:
+        vigil.append("Match très indécis : prudence")
+    vigil.append("Blessés, suspendus et compositions : non pris en compte par le calcul")
+
+    phrases = []
+    if comp:
+        if abs(sd[0] - se[0]) >= 0.5:
+            phrases.append(f"{nom_dom if sd[0] > se[0] else nom_ext} est en meilleure forme "
+                           "sur les 10 derniers matchs.")
+        else:
+            phrases.append("Les deux équipes ont une forme proche.")
+        if sd[3] is not None and se[3] is not None and abs(sd[3] - se[3]) >= 0.8:
+            phrases.append(f"{nom_dom if sd[3] > se[3] else nom_ext} cadre plus de tirs.")
+        if sd[2] >= 1.6:
+            phrases.append(f"{nom_dom} encaisse souvent.")
+        if se[2] >= 1.6:
+            phrases.append(f"{nom_ext} encaisse souvent.")
+    i = p.index(max(p))
+    phrases.append("Notre calcul donne l'avantage à " + (nom_dom if i == 0 else nom_ext)
+                   + "." if i != 1 else "Notre calcul voit surtout un match nul.")
+    conf = "Élevée" if max(p) >= 0.6 else "Moyenne" if max(p) >= 0.45 else "Faible"
+
+    return {"texte": " ".join(phrases), "conf": conf, "comp": comp,
+            "lieu": [bilan_lieu(cd, nom_dom, "dom", "à domicile"),
+                     bilan_lieu(ce, nom_ext, "ext", "à l'extérieur")],
+            "rang": rang, "face": face, "scenario": scenario, "vigil": vigil}
+
+
+def predire(dom, ext, moy_d, moy_e, notes, x=1):
     def poisson(k, m):
         return exp(-m) * m ** k / factorial(k)
     ld = moy_d * notes[dom][0] * notes[ext][1]
     le = moy_e * notes[ext][0] * notes[dom][1]
+    ld, le = ld * x, le / x
     p = [0, 0, 0]
     for i in range(11):
         for j in range(11):
@@ -187,9 +329,10 @@ def ligne(marche, choix, proba, code=""):
     return {"m": marche, "n": choix, "pc": round(proba, 4), "c": 0, "e": False, "k": code}
 
 
-def previsions(cd, ce, dom, ext, p, modele, stats):
+def previsions(cd, ce, dom, ext, p, modele, stats, x=1):
     """Les neuf prévisions d'un match, chacune avec sa probabilité."""
-    g = grille(*attendus(cd, ce, modele))
+    ld, le = attendus(cd, ce, modele)
+    g = grille(ld * x, le / x)
     total = lambda test: sum(v for (i, j), v in g.items() if test(i, j))
     noms = [f"Victoire {dom} (1)", "Match nul (N)", f"Victoire {ext} (2)"]
     i = p.index(max(p))
@@ -475,6 +618,11 @@ def main():
                         for s in ("mt", "co", "ca")}
     tout = [m for passe in passes.values() for m in passe]
     tout.sort(key=lambda m: m["date"])
+    reglage = Path("criteres.json")
+    contexte = Contexte(tout, json.loads(reglage.read_text()) if reglage.exists() else {})
+    avant = Path("donnees.json")
+    publies = {m["id"]: m for m in (json.loads(avant.read_text()) if avant.exists()
+                                    else {}).get("matchs", [])}
 
     for m in api(jour - timedelta(days=9), jour):
         h = histo.get(str(m["id"]))
@@ -493,9 +641,14 @@ def main():
         ligue = m["competition"]["code"]
         dom, ext = m["homeTeam"], m["awayTeam"]
         cd, ce = trouver(dom.get("name")), trouver(ext.get("name"))
-        p = None
+        p, x, fige = None, 1, None
         if ligue in modeles and cd in modeles[ligue][2] and ce in modeles[ligue][2]:
-            p = predire(cd, ce, *modeles[ligue])
+            x = contexte.facteur(cd, ce)
+            p = predire(cd, ce, *modeles[ligue], x=x)
+            vieux = publies.get(m["id"])
+            if (vieux and vieux.get("v", 14) < 15 and vieux.get("choix") and vieux.get("p")
+                    and m["utcDate"] < GEL):
+                fige, p = vieux, vieux["p"]
             histo[str(m["id"])] = {
                 "date": m["utcDate"], "ligue": ligue, "dom": nom_court(dom),
                 "ext": nom_court(ext), "p": p}
@@ -507,8 +660,13 @@ def main():
                        "fd": forme(cd, tout) if cd else [],
                        "fe": forme(ce, tout) if ce else []})
         if p:
-            matchs[-1]["choix"] = previsions(cd, ce, nom_court(dom), nom_court(ext), p,
-                                             modeles[ligue], stats[ligue])
+            matchs[-1]["v"] = 14 if fige else 15
+            matchs[-1]["choix"] = fige["choix"] if fige else previsions(
+                cd, ce, nom_court(dom), nom_court(ext), p, modeles[ligue], stats[ligue], x)
+            ld, le = attendus(cd, ce, modeles[ligue])
+            matchs[-1]["a"] = approfondie(cd, ce, nom_court(dom), nom_court(ext), passes[ligue],
+                                          maintenant.replace(tzinfo=None), ld * x, le / x, p,
+                                          fige is not None)
 
     resultats = sorted((h for h in histo.values() if "score" in h),
                        key=lambda h: h["date"], reverse=True)[:80]
