@@ -588,7 +588,12 @@ def finir(matchs, histo):
         m["fav"] = fav
         if str(m["id"]) in histo:
             histo[str(m["id"])]["fav"] = {"k": fav["k"], "n": fav["n"]}
-            histo[str(m["id"])]["choix"] = garder_choix(liste)
+            h = histo[str(m["id"])]
+            h["choix"] = garder_choix(liste)
+            h["fav"].update(pc=fav["pc"], c=fav.get("c", 0), e=fav.get("e", False))
+            for cle in ("a", "ld", "le"):  # l'analyse complète, à revoir après le match
+                if m.get(cle):
+                    h[cle] = m[cle]
 
 
 def reussi(code, dom, ext):
@@ -680,7 +685,8 @@ def avec_pronostics(h, passes):
 
 
 def garder_choix(liste):
-    return [{"m": x["m"], "n": x["n"], "pc": x["pc"], "k": x["k"]} for x in liste]
+    return [{"m": x["m"], "n": x["n"], "pc": x["pc"], "k": x["k"], "c": x.get("c", 0),
+             "e": x.get("e", False)} for x in liste]
 
 
 def date_iso(texte):
@@ -781,9 +787,19 @@ def main():
                                           fige is not None)
 
     archive = Path("anciens.json")  # pronostics publiés avant qu'on les enregistre
-    for numero, choix in (json.loads(archive.read_text()) if archive.exists() else {}).items():
-        if numero in histo:
-            histo[numero].setdefault("choix", choix)
+    for numero, v in (json.loads(archive.read_text()) if archive.exists() else {}).items():
+        h = histo.get(numero)
+        if not h or "a" in h:
+            continue
+        if isinstance(v, list):
+            h.setdefault("choix", v)
+            continue
+        for cle in ("choix", "a", "ld", "le"):
+            if v.get(cle):
+                h[cle] = v[cle]
+        fav = v.get("fav") or {}
+        if h.get("fav") and fav.get("k") == h["fav"].get("k"):
+            h["fav"].update(pc=fav.get("pc", 0), c=fav.get("c", 0), e=fav.get("e", False))
     resultats = sorted((h for h in histo.values() if "score" in h),
                        key=lambda h: h["date"], reverse=True)[:80]
     resultats = [avec_pronostics(h, passes) for h in resultats]
