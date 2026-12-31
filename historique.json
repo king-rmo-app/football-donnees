@@ -54,7 +54,63 @@
   },
   "score": "0 - 5",
   "ok": false,
-  "fav_ok": true
+  "fav_ok": true,
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Hull City (1)",
+    "pc": 0.3895,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7285,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.4486,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7638,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5022,
+    "k": "BY"
+   },
+   {
+    "m": "Score exact",
+    "n": "1 - 1",
+    "pc": 0.1288,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.5009,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5167,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5469,
+    "k": ""
+   }
+  ]
  },
  "560719": {
   "date": "2026-12-29T19:30:00Z",
@@ -72,7 +128,63 @@
   },
   "score": "1 - 1",
   "ok": false,
-  "fav_ok": false
+  "fav_ok": false,
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Brighton Hove (2)",
+    "pc": 0.4201,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7429,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.504,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7162,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.544,
+    "k": "BY"
+   },
+   {
+    "m": "Score exact",
+    "n": "1 - 1",
+    "pc": 0.122,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4115,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5999,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6892,
+    "k": ""
+   }
+  ]
  },
  "560720": {
   "date": "2026-12-29T20:15:00Z",
@@ -90,7 +202,63 @@
   },
   "score": "0 - 0",
   "ok": false,
-  "fav_ok": true
+  "fav_ok": true,
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Man City (2)",
+    "pc": 0.5146,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7581,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.521,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7008,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5371,
+    "k": "BY"
+   },
+   {
+    "m": "Score exact",
+    "n": "1 - 1",
+    "pc": 0.1148,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4287,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5873,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.5324,
+    "k": ""
+   }
+  ]
  },
  "560712": {
   "date": "2026-12-30T19:30:00Z",
@@ -108,7 +276,63 @@
   },
   "score": "1 - 2",
   "ok": true,
-  "fav_ok": true
+  "fav_ok": true,
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Arsenal (2)",
+    "pc": 0.5322,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Arsenal ou nul (X2)",
+    "pc": 0.7864,
+    "k": "X2"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.4439,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7677,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5346,
+    "k": "BN"
+   },
+   {
+    "m": "Score exact",
+    "n": "0 - 1",
+    "pc": 0.1347,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4615,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5215,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5076,
+    "k": ""
+   }
+  ]
  },
  "560715": {
   "date": "2026-12-30T19:30:00Z",
@@ -126,7 +350,63 @@
   },
   "score": "2 - 2",
   "ok": false,
-  "fav_ok": false
+  "fav_ok": false,
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Newcastle (1)",
+    "pc": 0.4521,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7485,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.517,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7045,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5496,
+    "k": "BY"
+   },
+   {
+    "m": "Score exact",
+    "n": "1 - 1",
+    "pc": 0.1192,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.3978,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.561,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6241,
+    "k": ""
+   }
+  ]
  },
  "560721": {
   "date": "2026-12-30T19:30:00Z",
@@ -144,7 +424,63 @@
   },
   "score": "0 - 2",
   "ok": true,
-  "fav_ok": true
+  "fav_ok": true,
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Bournemouth (2)",
+    "pc": 0.4335,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7542,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5531,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6705,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5814,
+    "k": "BY"
+   },
+   {
+    "m": "Score exact",
+    "n": "1 - 1",
+    "pc": 0.1149,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.3944,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5695,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5834,
+    "k": ""
+   }
+  ]
  },
  "560717": {
   "date": "2026-12-30T19:30:00Z",
@@ -162,7 +498,63 @@
   },
   "score": "2 - 0",
   "ok": true,
-  "fav_ok": true
+  "fav_ok": true,
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Man United (1)",
+    "pc": 0.5202,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Man United ou nul (1X)",
+    "pc": 0.7603,
+    "k": "1X"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.525,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6971,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5387,
+    "k": "BY"
+   },
+   {
+    "m": "Score exact",
+    "n": "1 - 1",
+    "pc": 0.1139,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4339,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5012,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6299,
+    "k": ""
+   }
+  ]
  },
  "560713": {
   "date": "2026-12-30T19:30:00Z",
@@ -180,7 +572,63 @@
   },
   "score": "1 - 3",
   "ok": true,
-  "fav_ok": false
+  "fav_ok": false,
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Brentford (2)",
+    "pc": 0.4584,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7604,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5731,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.651,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5935,
+    "k": "BY"
+   },
+   {
+    "m": "Score exact",
+    "n": "1 - 1",
+    "pc": 0.111,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Brentford mène",
+    "pc": 0.4469,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5594,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.6462,
+    "k": ""
+   }
+  ]
  },
  "560718": {
   "date": "2026-12-30T20:15:00Z",
@@ -198,7 +646,63 @@
   },
   "score": "0 - 4",
   "ok": true,
-  "fav_ok": false
+  "fav_ok": false,
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Chelsea (2)",
+    "pc": 0.5277,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.777,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.611,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6122,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.6074,
+    "k": "BY"
+   },
+   {
+    "m": "Score exact",
+    "n": "1 - 1",
+    "pc": 0.1014,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Chelsea mène",
+    "pc": 0.4454,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5282,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.7446,
+    "k": ""
+   }
+  ]
  },
  "560714": {
   "date": "2026-12-30T20:15:00Z",
@@ -216,7 +720,63 @@
   },
   "score": "2 - 5",
   "ok": true,
-  "fav_ok": false
+  "fav_ok": false,
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Liverpool (2)",
+    "pc": 0.3814,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7576,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5794,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6447,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.6055,
+    "k": "BY"
+   },
+   {
+    "m": "Score exact",
+    "n": "1 - 1",
+    "pc": 0.1116,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4103,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5916,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6785,
+    "k": ""
+   }
+  ]
  },
  "560724": {
   "date": "2027-01-01T20:00:00Z",
@@ -228,9 +788,65 @@
    0.2588,
    0.2322
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Leeds United (1)",
+    "pc": 0.5089,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Leeds United ou nul (1X)",
+    "pc": 0.7677,
+    "k": "1X"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5558,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7674,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5257,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-0  ·  1-1  ·  2-0",
+    "pc": 0.3519,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.491,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5379,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.5331,
+    "k": ""
+   }
+  ],
   "fav": {
-   "k": "U35",
-   "n": "Moins de 3,5 buts"
+   "k": "",
+   "n": "Aucun pari sûr sur ce match"
   }
  },
  "558473": {
@@ -242,6 +858,62 @@
    0.3902,
    0.2867,
    0.3231
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.3902,
+    "k": ""
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7133,
+    "k": "12"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.6099,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.8098,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5458,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-0  ·  0-1",
+    "pc": 0.3704,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4568,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5748,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.5117,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "U35",
@@ -258,6 +930,62 @@
    0.2227,
    0.2309
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Brighton Hove (1)",
+    "pc": 0.5464,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7773,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5928,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.631,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5861,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  2-1  ·  1-0",
+    "pc": 0.2894,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.3972,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5348,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6336,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -272,6 +1000,62 @@
    0.2958,
    0.2484,
    0.4559
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Atleti (2)",
+    "pc": 0.4559,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7517,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5304,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6921,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5597,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  0-1  ·  1-2",
+    "pc": 0.3058,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4051,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.6255,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6646,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "",
@@ -288,6 +1072,62 @@
    0.2456,
    0.4724
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Lazio (2)",
+    "pc": 0.4724,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7544,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5345,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6883,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5596,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  0-1  ·  1-2",
+    "pc": 0.3068,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4091,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.6084,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.8194,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -302,6 +1142,62 @@
    0.5098,
    0.2545,
    0.2357
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Torino (1)",
+    "pc": 0.5098,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Torino ou nul (1X)",
+    "pc": 0.7643,
+    "k": "1X"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5368,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7517,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5098,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-0  ·  1-1  ·  2-0",
+    "pc": 0.3418,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4988,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5779,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.5776,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "1X",
@@ -318,6 +1214,62 @@
    0.2761,
    0.3235
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.4004,
+    "k": ""
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7239,
+    "k": "12"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5721,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7806,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5155,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-0  ·  0-1",
+    "pc": 0.3491,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4592,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5561,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6879,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "U35",
    "n": "Moins de 3,5 buts"
@@ -332,6 +1284,62 @@
    0.8618,
    0.0982,
    0.04
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Arsenal (1)",
+    "pc": 0.8618,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Arsenal ou nul (1X)",
+    "pc": 0.96,
+    "k": "1X"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.6861,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.5285,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.6064,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "3-0  ·  2-0  ·  4-0",
+    "pc": 0.361,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Arsenal mène",
+    "pc": 0.6883,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5266,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5617,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "O25",
@@ -348,6 +1356,62 @@
    0.1368,
    0.0893
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Liverpool (1)",
+    "pc": 0.7739,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Liverpool ou nul (1X)",
+    "pc": 0.9107,
+    "k": "1X"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.7132,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.4959,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5493,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "2-0  ·  3-0  ·  2-1",
+    "pc": 0.2779,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Liverpool mène",
+    "pc": 0.6095,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.6411,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.5706,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "O25",
    "n": "Plus de 2,5 buts"
@@ -362,6 +1426,62 @@
    0.5855,
    0.2152,
    0.1993
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Brentford (1)",
+    "pc": 0.5855,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Brentford ou nul (1X)",
+    "pc": 0.8007,
+    "k": "1X"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5869,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6371,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5651,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  2-1  ·  1-0",
+    "pc": 0.2939,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Brentford mène",
+    "pc": 0.453,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5308,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5272,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "",
@@ -378,6 +1498,62 @@
    0.2537,
    0.2443
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Nottingham (1)",
+    "pc": 0.502,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Nottingham ou nul (1X)",
+    "pc": 0.7557,
+    "k": "1X"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5264,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7429,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5015,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-0  ·  2-1",
+    "pc": 0.3343,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4408,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5331,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5099,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "U35",
    "n": "Moins de 3,5 buts"
@@ -392,6 +1568,62 @@
    0.4426,
    0.2629,
    0.2945
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.4426,
+    "k": ""
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7371,
+    "k": "12"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5308,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7466,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5125,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-0  ·  2-1",
+    "pc": 0.3263,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4661,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5699,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6795,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "U35",
@@ -408,6 +1640,62 @@
    0.2406,
    0.3906
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.3906,
+    "k": ""
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7593,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5879,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.636,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.612,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-2  ·  2-1",
+    "pc": 0.278,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.3855,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.6138,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5622,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -422,6 +1710,62 @@
    0.6398,
    0.1745,
    0.1858
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Roma (1)",
+    "pc": 0.6398,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.8256,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.765,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.4293,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.6971,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "2-1  ·  3-1  ·  1-1",
+    "pc": 0.2275,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Roma mène",
+    "pc": 0.5183,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.7208,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6416,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "O25",
@@ -438,6 +1782,62 @@
    0.2386,
    0.2977
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Bournemouth (1)",
+    "pc": 0.4638,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7615,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5755,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6485,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5945,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  2-1  ·  1-0",
+    "pc": 0.288,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.3891,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5984,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.7049,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -452,6 +1852,62 @@
    0.5197,
    0.2362,
    0.2441
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Real Sociedad (1)",
+    "pc": 0.5197,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7638,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5458,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6775,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5561,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-0  ·  2-1",
+    "pc": 0.308,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4138,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5713,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.7152,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "",
@@ -468,6 +1924,62 @@
    0.2219,
    0.5682
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Milan (2)",
+    "pc": 0.5682,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Milan ou nul (X2)",
+    "pc": 0.7901,
+    "k": "X2"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5708,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6532,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.559,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-2  ·  0-1",
+    "pc": 0.3006,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Milan mène",
+    "pc": 0.4587,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.7327,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5183,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "X2",
    "n": "Milan ou nul (X2)"
@@ -482,6 +1994,62 @@
    0.6543,
    0.2053,
    0.1404
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Toulouse (1)",
+    "pc": 0.6543,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Toulouse ou nul (1X)",
+    "pc": 0.8596,
+    "k": "1X"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.527,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6952,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.527,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-0  ·  2-0  ·  1-1",
+    "pc": 0.3429,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Toulouse mène",
+    "pc": 0.4217,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5387,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.5371,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "1X",
@@ -498,6 +2066,62 @@
    0.2221,
    0.2334
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Monaco (1)",
+    "pc": 0.5444,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7778,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5985,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6251,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5915,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  2-1  ·  1-0",
+    "pc": 0.2866,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Monaco mène",
+    "pc": 0.388,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5261,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5336,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -512,6 +2136,62 @@
    0.0974,
    0.1487,
    0.7539
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Barça (2)",
+    "pc": 0.7539,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Barça ou nul (X2)",
+    "pc": 0.9026,
+    "k": "X2"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.6782,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.5378,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5336,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "0-2  ·  0-3  ·  1-2",
+    "pc": 0.2893,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Barça mène",
+    "pc": 0.4675,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5927,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6912,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "X2",
@@ -528,6 +2208,62 @@
    0.2597,
    0.2509
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Lorient (1)",
+    "pc": 0.4894,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Lorient ou nul (1X)",
+    "pc": 0.7491,
+    "k": "1X"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5444,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7581,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5098,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-0  ·  1-1  ·  2-0",
+    "pc": 0.3394,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4948,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.518,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5436,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "U35",
    "n": "Moins de 3,5 buts"
@@ -542,6 +2278,62 @@
    0.2476,
    0.2256,
    0.5268
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Stade Rennais (2)",
+    "pc": 0.5268,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7744,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5974,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6263,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5965,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-2  ·  0-1",
+    "pc": 0.2857,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Stade Rennais mène",
+    "pc": 0.4053,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5333,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6115,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "",
@@ -558,6 +2350,62 @@
    0.1059,
    0.0624
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Inter (1)",
+    "pc": 0.8317,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Inter ou nul (1X)",
+    "pc": 0.9376,
+    "k": "1X"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.7725,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.4193,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5461,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "3-0  ·  2-0  ·  3-1",
+    "pc": 0.2654,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Inter mène",
+    "pc": 0.5902,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5635,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.5048,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "1X",
    "n": "Inter ou nul (1X)"
@@ -572,6 +2420,62 @@
    0.5557,
    0.2247,
    0.2195
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Villarreal (1)",
+    "pc": 0.5557,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Villarreal ou nul (1X)",
+    "pc": 0.7804,
+    "k": "1X"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5705,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6536,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5638,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  2-1  ·  1-0",
+    "pc": 0.3001,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Villarreal mène",
+    "pc": 0.4827,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.605,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.7866,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "1X",
@@ -588,6 +2492,62 @@
    0.2202,
    0.2654
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Chelsea (1)",
+    "pc": 0.5144,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7798,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.6399,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.5811,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.6349,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  2-1  ·  1-0",
+    "pc": 0.264,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.3757,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.6173,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.8122,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -602,6 +2562,62 @@
    0.7009,
    0.1931,
    0.1059
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Como 1907 (1)",
+    "pc": 0.7009,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Como 1907 ou nul (1X)",
+    "pc": 0.894,
+    "k": "1X"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5024,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.722,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.591,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "2-0  ·  1-0  ·  3-0",
+    "pc": 0.3811,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Como 1907 mène",
+    "pc": 0.4784,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.546,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5126,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "1X",
@@ -618,6 +2634,62 @@
    0.2442,
    0.4638
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Olympique Lyon (2)",
+    "pc": 0.4638,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7558,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5469,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6765,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5715,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-2  ·  0-1",
+    "pc": 0.3003,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4093,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5158,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6774,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -632,6 +2704,62 @@
    0.2791,
    0.2381,
    0.4829
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Atalanta (2)",
+    "pc": 0.4829,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.762,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5661,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6578,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5829,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-2  ·  0-1",
+    "pc": 0.2949,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Atalanta mène",
+    "pc": 0.3981,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.503,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.6557,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "",
@@ -648,6 +2776,62 @@
    0.1314,
    0.0538
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Real Madrid (1)",
+    "pc": 0.8148,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Real Madrid ou nul (1X)",
+    "pc": 0.9462,
+    "k": "1X"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5857,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6383,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.6357,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "2-0  ·  3-0  ·  1-0",
+    "pc": 0.4053,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Real Madrid mène",
+    "pc": 0.5345,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5329,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.8427,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "1X",
    "n": "Real Madrid ou nul (1X)"
@@ -662,6 +2846,62 @@
    0.6385,
    0.212,
    0.1495
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Paris FC (1)",
+    "pc": 0.6385,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Paris FC ou nul (1X)",
+    "pc": 0.8505,
+    "k": "1X"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5172,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7043,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5253,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-0  ·  2-0  ·  1-1",
+    "pc": 0.3454,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Paris FC mène",
+    "pc": 0.4367,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.6022,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5517,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "1X",
@@ -678,6 +2918,62 @@
    0.2422,
    0.2433
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Lille (1)",
+    "pc": 0.5145,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7578,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5196,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7021,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.536,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-0  ·  2-1",
+    "pc": 0.3182,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4654,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.6215,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5948,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -692,6 +2988,62 @@
    0.6464,
    0.2006,
    0.153
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Man City (1)",
+    "pc": 0.6464,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Man City ou nul (1X)",
+    "pc": 0.847,
+    "k": "1X"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5734,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6507,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5201,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "2-0  ·  1-0  ·  2-1",
+    "pc": 0.3139,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Man City mène",
+    "pc": 0.5518,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.6279,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6141,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "",
@@ -708,6 +3060,62 @@
    0.2228,
    0.6414
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Napoli (2)",
+    "pc": 0.6414,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Napoli ou nul (X2)",
+    "pc": 0.8642,
+    "k": "X2"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5501,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7628,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5885,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "0-1  ·  0-2  ·  1-1",
+    "pc": 0.3893,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.5181,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5101,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.6158,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "X2",
    "n": "Napoli ou nul (X2)"
@@ -722,6 +3130,62 @@
    0.2995,
    0.2421,
    0.4584
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Elche (2)",
+    "pc": 0.4584,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7579,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5603,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6635,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5833,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-2  ·  0-1",
+    "pc": 0.2938,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Elche mène",
+    "pc": 0.3721,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.553,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6624,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "",
@@ -738,6 +3202,62 @@
    0.2283,
    0.4811
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Athletic (2)",
+    "pc": 0.4811,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7717,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.62,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6026,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.6267,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-2  ·  0-1",
+    "pc": 0.27,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Athletic mène",
+    "pc": 0.416,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.7621,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6484,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -752,6 +3272,62 @@
    0.2604,
    0.2273,
    0.5122
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire PSG (2)",
+    "pc": 0.5122,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7726,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.6013,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6223,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.6039,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-2  ·  0-1",
+    "pc": 0.2825,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "PSG mène",
+    "pc": 0.4067,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5465,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.649,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "",
@@ -768,6 +3344,62 @@
    0.2762,
    0.4222
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.4222,
+    "k": ""
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7238,
+    "k": "12"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5785,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7857,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5234,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  0-1  ·  1-0",
+    "pc": 0.3519,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4972,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5292,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.534,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "U35",
    "n": "Moins de 3,5 buts"
@@ -782,6 +3414,62 @@
    0.4995,
    0.2465,
    0.254
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Celta (1)",
+    "pc": 0.4995,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7535,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5105,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7104,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5331,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-0  ·  2-1",
+    "pc": 0.3201,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4429,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5279,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6281,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "",
@@ -798,6 +3486,62 @@
    0.2308,
    0.2329
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Real Betis (1)",
+    "pc": 0.5363,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7692,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5583,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6655,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5608,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  2-1  ·  1-0",
+    "pc": 0.3041,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4214,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5297,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.7178,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -812,6 +3556,62 @@
    0.4131,
    0.2603,
    0.3266
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.4131,
+    "k": ""
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7397,
+    "k": "12"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5087,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7275,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5346,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-0  ·  0-1",
+    "pc": 0.3123,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.3952,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.7113,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5827,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "U35",
@@ -828,6 +3628,62 @@
    0.1909,
    0.6823
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Roma (2)",
+    "pc": 0.6823,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Roma ou nul (X2)",
+    "pc": 0.8732,
+    "k": "X2"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5584,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6654,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5187,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "0-2  ·  0-1  ·  1-2",
+    "pc": 0.3339,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Roma mène",
+    "pc": 0.4887,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5484,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5885,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "X2",
    "n": "Roma ou nul (X2)"
@@ -842,6 +3698,62 @@
    0.6509,
    0.206,
    0.1431
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Arsenal (1)",
+    "pc": 0.6509,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Arsenal ou nul (1X)",
+    "pc": 0.8569,
+    "k": "1X"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5294,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.693,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5225,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-0  ·  2-0  ·  1-1",
+    "pc": 0.3405,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Arsenal mène",
+    "pc": 0.4406,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5005,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5087,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "1",
@@ -858,6 +3770,62 @@
    0.247,
    0.2437
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Nottingham (1)",
+    "pc": 0.5092,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Nottingham ou nul (1X)",
+    "pc": 0.7562,
+    "k": "1X"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5003,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.72,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5211,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-0  ·  2-1",
+    "pc": 0.3254,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4276,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5649,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6136,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -872,6 +3840,62 @@
    0.3177,
    0.2528,
    0.4294
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.4294,
+    "k": ""
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7471,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5205,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7013,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.556,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  0-1  ·  1-2",
+    "pc": 0.3047,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4493,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5558,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6058,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "",
@@ -888,6 +3912,62 @@
    0.2426,
    0.2533
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Brighton Hove (1)",
+    "pc": 0.5041,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7574,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5266,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6956,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.545,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-0  ·  2-1",
+    "pc": 0.3142,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4079,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5534,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6658,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -902,6 +3982,62 @@
    0.5648,
    0.2275,
    0.2076
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Milan (1)",
+    "pc": 0.5648,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Milan ou nul (1X)",
+    "pc": 0.7923,
+    "k": "1X"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5431,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6801,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5369,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-0  ·  2-1",
+    "pc": 0.3124,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Milan mène",
+    "pc": 0.4227,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.6709,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6358,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "1X",
@@ -918,6 +4054,62 @@
    0.238,
    0.5552
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Liverpool (2)",
+    "pc": 0.5552,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Liverpool ou nul (X2)",
+    "pc": 0.7932,
+    "k": "X2"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5017,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7213,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5028,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "0-1  ·  1-1  ·  0-2",
+    "pc": 0.3352,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4431,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5069,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6477,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -932,6 +4124,62 @@
    0.656,
    0.2071,
    0.1369
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Juventus (1)",
+    "pc": 0.656,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Juventus ou nul (1X)",
+    "pc": 0.8631,
+    "k": "1X"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5121,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7089,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5417,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-0  ·  2-0  ·  1-1",
+    "pc": 0.3532,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4506,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5471,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.6,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "1X",
@@ -948,6 +4196,62 @@
    0.2231,
    0.3944
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.3944,
+    "k": ""
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7769,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.6774,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.5387,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.6812,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-2  ·  2-1",
+    "pc": 0.2549,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Frosinone mène",
+    "pc": 0.3664,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.7022,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6478,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "BY",
    "n": "Oui"
@@ -962,6 +4266,62 @@
    0.4248,
    0.2893,
    0.2858
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.4248,
+    "k": ""
+   },
+   {
+    "m": "Double chance",
+    "n": "Lecce ou nul (1X)",
+    "pc": 0.7141,
+    "k": "1X"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.6285,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.8236,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5662,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-0  ·  1-1  ·  0-0",
+    "pc": 0.3843,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.5287,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5276,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.5479,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "U35",
@@ -978,6 +4338,62 @@
    0.251,
    0.4554
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Como 1907 (2)",
+    "pc": 0.4554,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.749,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5176,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7039,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5495,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  0-1  ·  1-2",
+    "pc": 0.3107,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.387,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.6252,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.5945,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -992,6 +4408,62 @@
    0.3603,
    0.2411,
    0.3986
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.3986,
+    "k": ""
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7589,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5849,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6391,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.6094,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-2  ·  2-1",
+    "pc": 0.2784,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Ipswich Town mène",
+    "pc": 0.3915,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.6494,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.5897,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "",
@@ -1008,6 +4480,62 @@
    0.2639,
    0.4131
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.4131,
+    "k": ""
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7361,
+    "k": "12"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5245,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7412,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5219,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  0-1  ·  1-0",
+    "pc": 0.3215,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4376,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.631,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6144,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "U35",
    "n": "Moins de 3,5 buts"
@@ -1022,6 +4550,62 @@
    0.2347,
    0.2166,
    0.5487
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Chelsea (2)",
+    "pc": 0.5487,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7834,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.6261,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.5961,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.613,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-2  ·  0-1",
+    "pc": 0.2736,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.391,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.551,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.7109,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "",
@@ -1038,6 +4622,62 @@
    0.2304,
    0.4833
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Inter (2)",
+    "pc": 0.4833,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7696,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.6068,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6165,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.6156,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-2  ·  0-1",
+    "pc": 0.2766,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.3619,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5729,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5993,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -1052,6 +4692,62 @@
    0.2732,
    0.2539,
    0.473
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Man City (2)",
+    "pc": 0.473,
+    "k": "2"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7462,
+    "k": "12"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.506,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7252,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5264,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  0-1  ·  1-2",
+    "pc": 0.3227,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4399,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.542,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.5694,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "",
@@ -1068,6 +4764,62 @@
    0.25,
    0.3705
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.3795,
+    "k": ""
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.75,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5434,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6798,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5776,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  2-1  ·  1-2",
+    "pc": 0.2847,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4076,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5063,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5789,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -1082,6 +4834,62 @@
    0.6597,
    0.2113,
    0.129
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Napoli (1)",
+    "pc": 0.6597,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Napoli ou nul (1X)",
+    "pc": 0.871,
+    "k": "1X"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5206,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7378,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5744,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-0  ·  2-0  ·  1-1",
+    "pc": 0.3755,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Napoli mène",
+    "pc": 0.4415,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5893,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.6312,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "1X",
@@ -1098,6 +4906,62 @@
    0.2262,
    0.29
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Man United (1)",
+    "pc": 0.4838,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7738,
+    "k": "12"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.6294,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.5926,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.6336,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  2-1  ·  1-0",
+    "pc": 0.2658,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.3943,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.626,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6736,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "",
    "n": "Aucun pari sûr sur ce match"
@@ -1113,6 +4977,62 @@
    0.1959,
    0.1669
   ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Dortmund (1)",
+    "pc": 0.6372,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Dortmund ou nul (1X)",
+    "pc": 0.8331,
+    "k": "1X"
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.6226,
+    "k": "O25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.5998,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5696,
+    "k": "BY"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "2-1  ·  2-0  ·  1-1",
+    "pc": 0.2853,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Dortmund mène",
+    "pc": 0.5292,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5003,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5879,
+    "k": ""
+   }
+  ],
   "fav": {
    "k": "1X",
    "n": "Dortmund ou nul (1X)"
@@ -1127,6 +5047,62 @@
    0.4518,
    0.2917,
    0.2565
+  ],
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Elche (1)",
+    "pc": 0.4518,
+    "k": "1"
+   },
+   {
+    "m": "Double chance",
+    "n": "Elche ou nul (1X)",
+    "pc": 0.7435,
+    "k": "1X"
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.6483,
+    "k": "U25"
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.8377,
+    "k": "U35"
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5892,
+    "k": "BN"
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-0  ·  1-1  ·  0-0",
+    "pc": 0.404,
+    "k": ""
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.5267,
+    "k": ""
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.7029,
+    "k": ""
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.819,
+    "k": ""
+   }
   ],
   "fav": {
    "k": "U35",
