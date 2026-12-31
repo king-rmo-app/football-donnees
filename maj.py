@@ -800,7 +800,8 @@ def main():
         fav = v.get("fav") or {}
         if h.get("fav") and fav.get("k") == h["fav"].get("k"):
             h["fav"].update(pc=fav.get("pc", 0), c=fav.get("c", 0), e=fav.get("e", False))
-    resultats = sorted((h for h in histo.values() if "score" in h),
+    resultats = sorted((h for h in histo.values()
+                        if "score" in h and h["date"] >= "2027-01-01"),  # anciens non affichés
                        key=lambda h: h["date"], reverse=True)[:80]
     resultats = [avec_pronostics(h, passes) for h in resultats]
     matchs.sort(key=lambda m: m["date"])
