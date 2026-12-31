@@ -588,12 +588,99 @@ def finir(matchs, histo):
         m["fav"] = fav
         if str(m["id"]) in histo:
             histo[str(m["id"])]["fav"] = {"k": fav["k"], "n": fav["n"]}
+            histo[str(m["id"])]["choix"] = garder_choix(liste)
 
 
 def reussi(code, dom, ext):
     return {"1": dom > ext, "N": dom == ext, "2": dom < ext, "1X": dom >= ext, "X2": dom <= ext,
             "12": dom != ext, "O25": dom + ext >= 3, "U35": dom + ext <= 3,
             "U25": dom + ext <= 2, "BY": dom > 0 and ext > 0, "BN": dom == 0 or ext == 0}[code]
+
+
+def suivre_coupon(coupon, histo, maintenant):
+    """Met à jour les matchs d'un coupon : G gagné, P perdu, A annulé, '' en attente."""
+    for x in coupon["matchs"]:
+        h = histo.get(str(x["id"]), {})
+        if x["etat"] == "" and "score" in h:
+            dom, ext = (int(v) for v in h["score"].split(" - "))
+            x["etat"] = "G" if reussi(x["k"], dom, ext) else "P"
+            x["score"] = h["score"]
+        elif x["etat"] == "" and (maintenant - date_iso(x["date"])).total_seconds() > 36 * 3600:
+            x["etat"] = "A"  # reporté ou sans résultat
+    etats = [x["etat"] for x in coupon["matchs"]]
+    coupon["etat"] = ("P" if "P" in etats else "" if "" in etats
+                      else "G" if "G" in etats else "A")
+    return "" not in etats
+
+
+def nouveau_coupon(matchs, maintenant):
+    """Au moins 5 paris à 75 % ou plus sur les 48 prochaines heures, 8 au maximum."""
+    bons = []
+    for m in matchs:
+        fav = m.get("fav") or {}
+        dans = (date_iso(m["date"]) - maintenant).total_seconds()
+        if (fav.get("k") and fav.get("pc", 0) >= 0.75 and m["date"] >= "2027"
+                and 1800 < dans <= 48 * 3600):
+            bons.append({"id": m["id"], "date": m["date"], "dom": m["dom"], "ext": m["ext"],
+                         "ligue": m["ligue"], "k": fav["k"], "n": fav["n"], "pc": fav["pc"],
+                         "c": fav.get("c", 0), "e": fav.get("e", False), "etat": ""})
+    if len(bons) < 5:
+        return None
+    bons = sorted(bons, key=lambda x: -x["pc"])[:8]
+    return {"id": int(maintenant.timestamp()), "etat": "",
+            "matchs": sorted(bons, key=lambda x: x["date"])}
+
+
+def coupons(matchs, histo, ancien, maintenant):
+    """Garde le coupon jusqu'à la fin de tous ses matchs, puis en prépare un autre."""
+    coupon, dernier = ancien.get("coupon"), ancien.get("coupon_dernier")
+    if coupon and suivre_coupon(coupon, histo, maintenant):
+        coupon, dernier = None, coupon
+    return coupon or nouveau_coupon(matchs, maintenant), dernier
+
+
+def juger_choix(x, h, stats_match):
+    """True réussi, False raté, None quand le résultat n'est pas encore connu."""
+    dom, ext = (int(v) for v in h["score"].split(" - "))
+    n = x["n"]
+    if x["m"] in ("Score exact", "3 scores probables"):
+        return f"{dom}-{ext}" in [t.replace(" ", "") for t in n.split("·")]
+    if x["k"]:
+        return reussi(x["k"], dom, ext)
+    if not stats_match:
+        return None
+    if x["m"] == "Mi-temps" and stats_match["mt"]:
+        a, b = stats_match["mt"]
+        if n == "Égalité":
+            return a == b
+        return a > b if n == f"{h['dom']} mène" else b > a
+    stat = {"Corners": "co", "Cartons": "ca"}.get(x["m"])
+    if stat and stats_match[stat]:
+        total = sum(stats_match[stat])
+        seuil = float(n.split(" de ")[1].split()[0].replace(",", "."))
+        return total > seuil if n.startswith("Plus") else total < seuil
+    return None
+
+
+def chercher_match(h, passe):
+    """Le même match dans les fichiers de statistiques (mi-temps, corners, cartons)."""
+    cd, ce = h.get("cd") or trouver(h["dom"]), h.get("ce") or trouver(h["ext"])
+    jour = date_iso(h["date"]).date()
+    for m in passe:
+        if m["dom"] == cd and m["ext"] == ce and abs((m["date"].date() - jour).days) <= 1:
+            return m
+    return None
+
+
+def avec_pronostics(h, passes):
+    if not h.get("choix"):
+        return h
+    stats_match = chercher_match(h, passes.get(h["ligue"], []))
+    return dict(h, choix=[dict(x, r=juger_choix(x, h, stats_match)) for x in h["choix"]])
+
+
+def garder_choix(liste):
+    return [{"m": x["m"], "n": x["n"], "pc": x["pc"], "k": x["k"]} for x in liste]
 
 
 def date_iso(texte):
@@ -693,17 +780,23 @@ def main():
                                           maintenant.replace(tzinfo=None), ld * x, le / x, p,
                                           fige is not None)
 
+    archive = Path("anciens.json")  # pronostics publiés avant qu'on les enregistre
+    for numero, choix in (json.loads(archive.read_text()) if archive.exists() else {}).items():
+        if numero in histo:
+            histo[numero].setdefault("choix", choix)
     resultats = sorted((h for h in histo.values() if "score" in h),
                        key=lambda h: h["date"], reverse=True)[:80]
+    resultats = [avec_pronostics(h, passes) for h in resultats]
     matchs.sort(key=lambda m: m["date"])
     sortie = Path("donnees.json")
     ancien = json.loads(sortie.read_text()) if sortie.exists() else {}
     cotes_maj, cotes_info = ajouter_cotes(matchs, ancien, maintenant)
     finir(matchs, histo)
+    coupon, dernier = coupons(matchs, histo, ancien, maintenant)
     fichier.write_text(json.dumps(histo, ensure_ascii=False, indent=1))
     Path("donnees.json").write_text(json.dumps(
         {"maj": maintenant.strftime("%Y-%m-%dT%H:%M:%SZ"), "matchs": matchs,
-         "resultats": resultats, "cotes_lues": cotes_maj, "cotes_info": cotes_info},
+         "resultats": resultats, "coupon": coupon, "coupon_dernier": dernier, "cotes_lues": cotes_maj, "cotes_info": cotes_info},
         ensure_ascii=False))
     print(f"{len(matchs)} matchs, {len(resultats)} résultats")
 
