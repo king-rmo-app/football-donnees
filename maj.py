@@ -132,6 +132,7 @@ def forces(passe, jour):
     return moy_d, moy_e, notes
 
 
+FAVORI = {}
 GEL = "2027-01-01T00:00:00Z"   # avant cette date, les pronostics déjà publiés ne changent pas
 
 
@@ -555,6 +556,16 @@ def corriger(m):
             x.update(n="Match indécis : pas de vainqueur conseillé", k="")
 
 
+def favori(liste, reglage):
+    """Un favori seulement s'il est probable ET au-dessus de l'habituel pour ce type de pari."""
+    base = reglage["base"]
+    permis = [x for x in liste if x["k"] in base and x["pc"] >= reglage["seuil"]
+              and x["pc"] - base[x["k"]] >= reglage["ecart"] and not 0 < x["c"] < 1.30]
+    if permis:
+        return max(permis, key=lambda x: x["pc"])
+    return {"m": "", "n": "Aucun pari sûr sur ce match", "pc": 0, "c": 0, "e": False, "k": ""}
+
+
 def finir(matchs, histo):
     """Pose les cotes sur les prévisions et choisit le favori."""
     for m in matchs:
@@ -573,15 +584,7 @@ def finir(matchs, histo):
                 v = c.get("2" if k == "12" else "N")
                 if u and v:  # double chance estimée à partir de 1, N, 2
                     x["c"], x["e"] = round(1 / (1 / u + 1 / v), 2), True
-        # « Pas de match nul » n'est plus jamais le favori
-        permis = [x for x in liste if x["k"] not in ("", "12")]
-        possibles = [x for x in permis if x["c"] >= 1.30]
-        if possibles:
-            fav = max(possibles, key=lambda x: x["pc"])
-        else:  # pas encore de cote : victoire à 60 % ou plus, sinon double chance
-            fav = (liste[0] if liste[0]["pc"] >= 0.6 and liste[0]["k"] in ("1", "2")
-                   else max((x for x in permis if x["k"] not in ("1", "2", "N")),
-                            key=lambda x: x["pc"]))
+        fav = favori(liste, FAVORI)
         m["fav"] = fav
         if str(m["id"]) in histo:
             histo[str(m["id"])]["fav"] = {"k": fav["k"], "n": fav["n"]}
@@ -613,6 +616,7 @@ def api(debut, fin):
 
 
 def main():
+    FAVORI.update(json.loads(Path("favori.json").read_text()))
     maintenant = datetime.now(timezone.utc)
     jour = maintenant.date()
     fichier = Path("historique.json")
@@ -648,7 +652,7 @@ def main():
             reel = 0 if but["home"] > but["away"] else 1 if but["home"] == but["away"] else 2
             h["score"] = f"{but['home']} - {but['away']}"
             h["ok"] = h["p"].index(max(h["p"])) == reel
-            if h.get("fav"):
+            if h.get("fav", {}).get("k"):
                 h["fav_ok"] = reussi(h["fav"]["k"], but["home"], but["away"])
 
     matchs = []
