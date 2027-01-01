@@ -1468,7 +1468,7 @@
     "n": "Victoire Leeds United (1)",
     "pc": 0.5089,
     "k": "1",
-    "c": 1.84,
+    "c": 1.9,
     "e": false
    },
    {
@@ -1788,7 +1788,7 @@
     "n": "Victoire Brighton Hove (1)",
     "pc": 0.5464,
     "k": "1",
-    "c": 1.81,
+    "c": 1.86,
     "e": false
    },
    {
@@ -1797,14 +1797,14 @@
     "pc": 0.7773,
     "k": "12",
     "c": 1.27,
-    "e": true
+    "e": false
    },
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
     "pc": 0.5928,
     "k": "O25",
-    "c": 0,
+    "c": 1.53,
     "e": false
    },
    {
@@ -1812,7 +1812,7 @@
     "n": "Moins de 3,5 buts",
     "pc": 0.631,
     "k": "U35",
-    "c": 0,
+    "c": 1.67,
     "e": false
    },
    {
@@ -1820,7 +1820,7 @@
     "n": "Oui",
     "pc": 0.5861,
     "k": "BY",
-    "c": 0,
+    "c": 1.49,
     "e": false
    },
    {
@@ -1957,15 +1957,15 @@
     "n": "Pas de match nul (12)",
     "pc": 0.7516,
     "k": "12",
-    "c": 1.29,
-    "e": true
+    "c": 1.27,
+    "e": false
    },
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
     "pc": 0.5304,
     "k": "O25",
-    "c": 0,
+    "c": 1.78,
     "e": false
    },
    {
@@ -1973,7 +1973,7 @@
     "n": "Moins de 3,5 buts",
     "pc": 0.6921,
     "k": "U35",
-    "c": 0,
+    "c": 1.44,
     "e": false
    },
    {
@@ -1981,7 +1981,7 @@
     "n": "Oui",
     "pc": 0.5597,
     "k": "BY",
-    "c": 0,
+    "c": 1.68,
     "e": false
    },
    {
@@ -2411,9 +2411,9 @@
    0.3235
   ],
   "fav": {
-   "k": "U35",
-   "n": "Moins de 3,5 buts",
-   "pc": 0.7806,
+   "k": "",
+   "n": "Aucun pari sûr sur ce match",
+   "pc": 0,
    "c": 0,
    "e": false
   },
@@ -2431,15 +2431,15 @@
     "n": "Pas de match nul (12)",
     "pc": 0.7239,
     "k": "12",
-    "c": 1.37,
-    "e": true
+    "c": 1.35,
+    "e": false
    },
    {
     "m": "Buts (seuil 2,5)",
     "n": "Moins de 2,5 buts",
     "pc": 0.572,
     "k": "U25",
-    "c": 0,
+    "c": 1.71,
     "e": false
    },
    {
@@ -2447,7 +2447,7 @@
     "n": "Moins de 3,5 buts",
     "pc": 0.7806,
     "k": "U35",
-    "c": 0,
+    "c": 1.23,
     "e": false
    },
    {
@@ -2455,7 +2455,7 @@
     "n": "Non",
     "pc": 0.5154,
     "k": "BN",
-    "c": 0,
+    "c": 1.78,
     "e": false
    },
    {
@@ -2570,7 +2570,7 @@
    "k": "O25",
    "n": "Plus de 2,5 buts",
    "pc": 0.6861,
-   "c": 0,
+   "c": 1.43,
    "e": false
   },
   "choix": [
@@ -2587,15 +2587,15 @@
     "n": "Arsenal ou nul (1X)",
     "pc": 0.96,
     "k": "1X",
-    "c": 1.05,
-    "e": true
+    "c": 1.02,
+    "e": false
    },
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
     "pc": 0.6861,
     "k": "O25",
-    "c": 0,
+    "c": 1.43,
     "e": false
    },
    {
@@ -2603,7 +2603,7 @@
     "n": "Moins de 3,5 buts",
     "pc": 0.5286,
     "k": "U35",
-    "c": 0,
+    "c": 1.81,
     "e": false
    },
    {
@@ -2611,7 +2611,7 @@
     "n": "Non",
     "pc": 0.6063,
     "k": "BN",
-    "c": 0,
+    "c": 1.68,
     "e": false
    },
    {
@@ -2728,7 +2728,7 @@
    "k": "O25",
    "n": "Plus de 2,5 buts",
    "pc": 0.7131,
-   "c": 0,
+   "c": 1.35,
    "e": false
   },
   "choix": [
@@ -2745,15 +2745,15 @@
     "n": "Liverpool ou nul (1X)",
     "pc": 0.9106,
     "k": "1X",
-    "c": 1.08,
-    "e": true
+    "c": 1.06,
+    "e": false
    },
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
     "pc": 0.7131,
     "k": "O25",
-    "c": 0,
+    "c": 1.35,
     "e": false
    },
    {
@@ -2761,7 +2761,7 @@
     "n": "Moins de 3,5 buts",
     "pc": 0.496,
     "k": "U35",
-    "c": 0,
+    "c": 1.99,
     "e": false
    },
    {
@@ -2769,7 +2769,7 @@
     "n": "Oui",
     "pc": 0.5494,
     "k": "BY",
-    "c": 0,
+    "c": 1.69,
     "e": false
    },
    {
@@ -2892,7 +2892,7 @@
     "n": "Victoire Brentford (1)",
     "pc": 0.5855,
     "k": "1",
-    "c": 1.7,
+    "c": 1.64,
     "e": false
    },
    {
@@ -2900,15 +2900,15 @@
     "n": "Brentford ou nul (1X)",
     "pc": 0.8007,
     "k": "1X",
-    "c": 1.22,
-    "e": true
+    "c": 1.19,
+    "e": false
    },
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
     "pc": 0.5869,
     "k": "O25",
-    "c": 0,
+    "c": 1.58,
     "e": false
    },
    {
@@ -2916,7 +2916,7 @@
     "n": "Moins de 3,5 buts",
     "pc": 0.6371,
     "k": "U35",
-    "c": 0,
+    "c": 1.63,
     "e": false
    },
    {
@@ -2924,7 +2924,7 @@
     "n": "Oui",
     "pc": 0.5651,
     "k": "BY",
-    "c": 0,
+    "c": 1.6,
     "e": false
    },
    {
@@ -3044,7 +3044,7 @@
    "k": "U35",
    "n": "Moins de 3,5 buts",
    "pc": 0.7429,
-   "c": 0,
+   "c": 1.31,
    "e": false
   },
   "choix": [
@@ -3061,15 +3061,15 @@
     "n": "Nottingham ou nul (1X)",
     "pc": 0.7557,
     "k": "1X",
-    "c": 1.28,
-    "e": true
+    "c": 1.26,
+    "e": false
    },
    {
     "m": "Buts (seuil 2,5)",
     "n": "Moins de 2,5 buts",
     "pc": 0.5264,
     "k": "U25",
-    "c": 0,
+    "c": 1.88,
     "e": false
    },
    {
@@ -3077,7 +3077,7 @@
     "n": "Moins de 3,5 buts",
     "pc": 0.7429,
     "k": "U35",
-    "c": 0,
+    "c": 1.31,
     "e": false
    },
    {
@@ -3085,7 +3085,7 @@
     "n": "Oui",
     "pc": 0.5015,
     "k": "BY",
-    "c": 0,
+    "c": 1.83,
     "e": false
    },
    {
@@ -3205,7 +3205,7 @@
    "k": "U35",
    "n": "Moins de 3,5 buts",
    "pc": 0.7466,
-   "c": 0,
+   "c": 1.31,
    "e": false
   },
   "choix": [
@@ -3222,15 +3222,15 @@
     "n": "Pas de match nul (12)",
     "pc": 0.7371,
     "k": "12",
-    "c": 1.38,
-    "e": true
+    "c": 1.37,
+    "e": false
    },
    {
     "m": "Buts (seuil 2,5)",
     "n": "Moins de 2,5 buts",
     "pc": 0.5307,
     "k": "U25",
-    "c": 0,
+    "c": 1.86,
     "e": false
    },
    {
@@ -3238,7 +3238,7 @@
     "n": "Moins de 3,5 buts",
     "pc": 0.7466,
     "k": "U35",
-    "c": 0,
+    "c": 1.31,
     "e": false
    },
    {
@@ -3246,7 +3246,7 @@
     "n": "Oui",
     "pc": 0.5125,
     "k": "BY",
-    "c": 0,
+    "c": 1.75,
     "e": false
    },
    {
@@ -3379,8 +3379,8 @@
     "n": "Pas de match nul (12)",
     "pc": 0.7594,
     "k": "12",
-    "c": 0,
-    "e": false
+    "c": 1.37,
+    "e": true
    },
    {
     "m": "Plus de buts",
@@ -3687,7 +3687,7 @@
     "n": "Victoire Bournemouth (1)",
     "pc": 0.4637,
     "k": "1",
-    "c": 2.38,
+    "c": 2.35,
     "e": false
    },
    {
@@ -3695,15 +3695,15 @@
     "n": "Pas de match nul (12)",
     "pc": 0.7614,
     "k": "12",
-    "c": 1.33,
-    "e": true
+    "c": 1.31,
+    "e": false
    },
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
     "pc": 0.5755,
     "k": "O25",
-    "c": 0,
+    "c": 1.64,
     "e": false
    },
    {
@@ -3711,7 +3711,7 @@
     "n": "Moins de 3,5 buts",
     "pc": 0.6485,
     "k": "U35",
-    "c": 0,
+    "c": 1.56,
     "e": false
    },
    {
@@ -3719,7 +3719,7 @@
     "n": "Oui",
     "pc": 0.5945,
     "k": "BY",
-    "c": 0,
+    "c": 1.47,
     "e": false
    },
    {
@@ -3856,15 +3856,15 @@
     "n": "Pas de match nul (12)",
     "pc": 0.7638,
     "k": "12",
-    "c": 1.27,
-    "e": true
+    "c": 1.26,
+    "e": false
    },
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
     "pc": 0.5458,
     "k": "O25",
-    "c": 0,
+    "c": 1.7,
     "e": false
    },
    {
@@ -3872,7 +3872,7 @@
     "n": "Moins de 3,5 buts",
     "pc": 0.6775,
     "k": "U35",
-    "c": 0,
+    "c": 1.51,
     "e": false
    },
    {
@@ -3880,7 +3880,7 @@
     "n": "Oui",
     "pc": 0.5561,
     "k": "BY",
-    "c": 0,
+    "c": 1.64,
     "e": false
    },
    {
@@ -4154,10 +4154,10 @@
    0.1404
   ],
   "fav": {
-   "k": "1X",
-   "n": "Toulouse ou nul (1X)",
-   "pc": 0.8596,
-   "c": 0,
+   "k": "1",
+   "n": "Victoire Toulouse (1)",
+   "pc": 0.6543,
+   "c": 1.55,
    "e": false
   },
   "choix": [
@@ -4166,7 +4166,7 @@
     "n": "Victoire Toulouse (1)",
     "pc": 0.6543,
     "k": "1",
-    "c": 0,
+    "c": 1.55,
     "e": false
    },
    {
@@ -4174,8 +4174,8 @@
     "n": "Toulouse ou nul (1X)",
     "pc": 0.8596,
     "k": "1X",
-    "c": 0,
-    "e": false
+    "c": 1.16,
+    "e": true
    },
    {
     "m": "Plus de buts",
@@ -4325,7 +4325,7 @@
     "n": "Victoire Monaco (1)",
     "pc": 0.5444,
     "k": "1",
-    "c": 0,
+    "c": 2.02,
     "e": false
    },
    {
@@ -4333,8 +4333,8 @@
     "n": "Pas de match nul (12)",
     "pc": 0.7778,
     "k": "12",
-    "c": 0,
-    "e": false
+    "c": 1.33,
+    "e": true
    },
    {
     "m": "Plus de buts",
@@ -4643,7 +4643,7 @@
     "n": "Victoire Lorient (1)",
     "pc": 0.4894,
     "k": "1",
-    "c": 0,
+    "c": 1.69,
     "e": false
    },
    {
@@ -4651,8 +4651,8 @@
     "n": "Lorient ou nul (1X)",
     "pc": 0.7491,
     "k": "1X",
-    "c": 0,
-    "e": false
+    "c": 1.19,
+    "e": true
    },
    {
     "m": "Buts (seuil 2,5)",
@@ -4801,7 +4801,7 @@
     "n": "Victoire Stade Rennais (2)",
     "pc": 0.5267,
     "k": "2",
-    "c": 0,
+    "c": 2.06,
     "e": false
    },
    {
@@ -4809,8 +4809,8 @@
     "n": "Pas de match nul (12)",
     "pc": 0.7744,
     "k": "12",
-    "c": 0,
-    "e": false
+    "c": 1.32,
+    "e": true
    },
    {
     "m": "Plus de buts",
@@ -5594,7 +5594,7 @@
     "n": "Victoire Olympique Lyon (2)",
     "pc": 0.4637,
     "k": "2",
-    "c": 0,
+    "c": 2.01,
     "e": false
    },
    {
@@ -5602,8 +5602,8 @@
     "n": "Pas de match nul (12)",
     "pc": 0.7558,
     "k": "12",
-    "c": 0,
-    "e": false
+    "c": 1.36,
+    "e": true
    },
    {
     "m": "Plus de buts",
@@ -6053,9 +6053,9 @@
    0.1495
   ],
   "fav": {
-   "k": "1X",
-   "n": "Paris FC ou nul (1X)",
-   "pc": 0.8505,
+   "k": "",
+   "n": "Aucun pari sûr sur ce match",
+   "pc": 0,
    "c": 0,
    "e": false
   },
@@ -6065,7 +6065,7 @@
     "n": "Victoire Paris FC (1)",
     "pc": 0.6385,
     "k": "1",
-    "c": 0,
+    "c": 1.37,
     "e": false
    },
    {
@@ -6073,8 +6073,8 @@
     "n": "Paris FC ou nul (1X)",
     "pc": 0.8505,
     "k": "1X",
-    "c": 0,
-    "e": false
+    "c": 1.1,
+    "e": true
    },
    {
     "m": "Plus de buts",
@@ -6221,7 +6221,7 @@
     "n": "Victoire Lille (1)",
     "pc": 0.5145,
     "k": "1",
-    "c": 0,
+    "c": 2.01,
     "e": false
    },
    {
@@ -6229,8 +6229,8 @@
     "n": "Pas de match nul (12)",
     "pc": 0.7579,
     "k": "12",
-    "c": 0,
-    "e": false
+    "c": 1.35,
+    "e": true
    },
    {
     "m": "Plus de buts",
@@ -7005,7 +7005,7 @@
     "n": "Victoire PSG (2)",
     "pc": 0.5122,
     "k": "2",
-    "c": 0,
+    "c": 1.67,
     "e": false
    },
    {
@@ -7013,8 +7013,8 @@
     "n": "Pas de match nul (12)",
     "pc": 0.7727,
     "k": "12",
-    "c": 0,
-    "e": false
+    "c": 1.25,
+    "e": true
    },
    {
     "m": "Plus de buts",
@@ -10183,7 +10183,7 @@
     "n": "Victoire Man City (2)",
     "pc": 0.4729,
     "k": "2",
-    "c": 2.31,
+    "c": 2.18,
     "e": false
    },
    {
@@ -10663,7 +10663,7 @@
     "n": "Victoire Man United (1)",
     "pc": 0.4837,
     "k": "1",
-    "c": 0,
+    "c": 2.12,
     "e": false
    },
    {
@@ -10671,8 +10671,8 @@
     "n": "Pas de match nul (12)",
     "pc": 0.7737,
     "k": "12",
-    "c": 0,
-    "e": false
+    "c": 1.32,
+    "e": true
    },
    {
     "m": "Plus de buts",
