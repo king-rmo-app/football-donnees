@@ -1,0 +1,26 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Analyses Foot : invitation</title>
+<style>
+body{margin:0;font-family:sans-serif;background:linear-gradient(135deg,#0B1F3A,#7C3AED);color:#fff;
+min-height:100vh;text-align:center;padding:24px;box-sizing:border-box}
+.b{display:block;margin:14px auto;max-width:340px;padding:16px;border-radius:30px;color:#fff;
+font-weight:700;text-decoration:none;background:#2563EB;border:0;font-size:16px;width:100%}
+.code{font-size:22px;font-weight:700;letter-spacing:1px;margin:10px}
+.ball{font-size:64px;animation:t 2s linear infinite;display:inline-block}
+@keyframes t{to{transform:rotate(360deg)}}
+p{max-width:340px;margin:10px auto;font-size:14px}
+</style></head><body>
+<div class="ball">⚽</div><h1>Analyses Foot</h1><p>Un ami vous invite. Son code :</p>
+<div class="code" id="c">-</div>
+<a class="b" href="https://github.com/king-rmo-app/football-donnees/releases/latest/download/Analyses-Foot.apk">1. Télécharger et installer l'application</a>
+<a class="b" id="u" style="background:#DB2777" href="#">2. Utiliser le code</a>
+<button class="b" id="k" style="background:#3730A3">Copier le code</button>
+<p>Si le bouton 2 ne répond pas, ouvrez cette page dans Chrome, ou collez le code dans « Code parrain » à l'inscription.</p>
+<p>Réservé aux adultes. Aucun gain n'est garanti.</p>
+<script>
+var c=(new URLSearchParams(location.search).get("c")||"").toUpperCase().replace(/[^0-9A-Z-]/g,"").slice(0,24);
+document.getElementById("c").textContent=c||"Aucun code";
+document.getElementById("u").href="intent://parrain?c="+c+"#Intent;scheme=rmofoot;package=com.rmolegende.foot;end";
+document.getElementById("k").onclick=function(){navigator.clipboard.writeText(c).then(()=>{this.textContent="Code copié ✔"})};
+</script></body></html>
