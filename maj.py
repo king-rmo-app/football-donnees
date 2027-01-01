@@ -618,30 +618,40 @@ def suivre_coupon(coupon, histo, maintenant):
     return "" not in etats
 
 
-def nouveau_coupon(matchs, maintenant):
-    """Au moins 5 paris à 75 % ou plus sur les 48 prochaines heures, 8 au maximum."""
-    bons = []
+def nouveaux_coupons(matchs, jours_pris, maintenant):
+    """Un coupon par jour : au moins 5 paris à 75 % ou plus, 8 au maximum."""
+    jours = {}
     for m in matchs:
         fav = m.get("fav") or {}
         dans = (date_iso(m["date"]) - maintenant).total_seconds()
         if (fav.get("k") and fav.get("pc", 0) >= 0.75 and m["date"] >= "2027"
-                and 1800 < dans <= 48 * 3600):
-            bons.append({"id": m["id"], "date": m["date"], "dom": m["dom"], "ext": m["ext"],
-                         "ligue": m["ligue"], "k": fav["k"], "n": fav["n"], "pc": fav["pc"],
-                         "c": fav.get("c", 0), "e": fav.get("e", False), "etat": ""})
-    if len(bons) < 5:
-        return None
-    bons = sorted(bons, key=lambda x: -x["pc"])[:8]
-    return {"id": int(maintenant.timestamp()), "etat": "",
-            "matchs": sorted(bons, key=lambda x: x["date"])}
+                and 1800 < dans <= 48 * 3600 and m["date"][:10] not in jours_pris):
+            jours.setdefault(m["date"][:10], []).append(
+                {"id": m["id"], "date": m["date"], "dom": m["dom"], "ext": m["ext"],
+                 "ligue": m["ligue"], "k": fav["k"], "n": fav["n"], "pc": fav["pc"],
+                 "c": fav.get("c", 0), "e": fav.get("e", False), "etat": ""})
+    nouveaux = []
+    for jour, bons in sorted(jours.items()):
+        if len(bons) >= 5:
+            bons = sorted(bons, key=lambda x: -x["pc"])[:8]
+            nouveaux.append({"id": int(jour.replace("-", "")), "jour": jour, "etat": "",
+                             "matchs": sorted(bons, key=lambda x: x["date"])})
+    return nouveaux
 
 
 def coupons(matchs, histo, ancien, maintenant):
-    """Garde le coupon jusqu'à la fin de tous ses matchs, puis en prépare un autre."""
-    coupon, dernier = ancien.get("coupon"), ancien.get("coupon_dernier")
-    if coupon and suivre_coupon(coupon, histo, maintenant):
-        coupon, dernier = None, coupon
-    return coupon or nouveau_coupon(matchs, maintenant), dernier
+    """Tous les coupons en cours, et les terminés pendant 7 jours."""
+    liste = ancien.get("coupons")
+    if liste is None:  # reprise des coupons de l'ancien format
+        liste = [c for c in (ancien.get("coupon"), ancien.get("coupon_dernier")) if c]
+    for c in liste:
+        c.setdefault("jour", c["matchs"][0]["date"][:10])
+        suivre_coupon(c, histo, maintenant)
+    liste = [c for c in liste
+             if any(x["etat"] == "" for x in c["matchs"])
+             or (maintenant - date_iso(max(x["date"] for x in c["matchs"]))).days < 7]
+    liste += nouveaux_coupons(matchs, {c["jour"] for c in liste}, maintenant)
+    return sorted(liste, key=lambda c: c["jour"])
 
 
 def juger_choix(x, h, stats_match):
@@ -809,11 +819,14 @@ def main():
     ancien = json.loads(sortie.read_text()) if sortie.exists() else {}
     cotes_maj, cotes_info = ajouter_cotes(matchs, ancien, maintenant)
     finir(matchs, histo)
-    coupon, dernier = coupons(matchs, histo, ancien, maintenant)
+    tous = coupons(matchs, histo, ancien, maintenant)
+    # pour les anciennes versions de l'application
+    coupon = next((c for c in tous if c["etat"] == ""), None)
+    dernier = next((c for c in reversed(tous) if c["etat"] != ""), None)
     fichier.write_text(json.dumps(histo, ensure_ascii=False, indent=1))
     Path("donnees.json").write_text(json.dumps(
         {"maj": maintenant.strftime("%Y-%m-%dT%H:%M:%SZ"), "matchs": matchs,
-         "resultats": resultats, "coupon": coupon, "coupon_dernier": dernier, "cotes_lues": cotes_maj, "cotes_info": cotes_info},
+         "resultats": resultats, "coupons": tous, "coupon": coupon, "coupon_dernier": dernier, "cotes_lues": cotes_maj, "cotes_info": cotes_info},
         ensure_ascii=False))
     print(f"{len(matchs)} matchs, {len(resultats)} résultats")
 
