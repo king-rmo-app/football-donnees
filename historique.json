@@ -1603,7 +1603,9 @@
    ]
   },
   "ld": "https://crests.football-data.org/341.png",
-  "le": "https://crests.football-data.org/62.png"
+  "le": "https://crests.football-data.org/62.png",
+  "score": "3 - 1",
+  "ok": true
  },
  "558473": {
   "date": "2027-01-02T11:30:00Z",
@@ -1690,7 +1692,7 @@
    {
     "m": "Cartons",
     "n": "Moins de 3,5 cartons",
-    "pc": 0.5117,
+    "pc": 0.5116,
     "k": "",
     "c": 0,
     "e": false
@@ -1771,7 +1773,7 @@
   "dom": "Brighton Hove",
   "ext": "Man United",
   "p": [
-   0.5464,
+   0.5463,
    0.2227,
    0.2309
   ],
@@ -1786,7 +1788,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Brighton Hove (1)",
-    "pc": 0.5464,
+    "pc": 0.5463,
     "k": "1",
     "c": 1.86,
     "e": false
@@ -1794,7 +1796,7 @@
    {
     "m": "Double chance",
     "n": "Pas de match nul (12)",
-    "pc": 0.7773,
+    "pc": 0.7772,
     "k": "12",
     "c": 1.27,
     "e": false
@@ -1810,7 +1812,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.631,
+    "pc": 0.6311,
     "k": "U35",
     "c": 1.67,
     "e": false
@@ -1918,8 +1920,7 @@
     "Man United : plus de 2,5 buts dans 7/10 matchs, les deux marquent dans 5/10"
    ],
    "vigil": [
-    "Brighton Hove : dernier match de championnat il y a 3 jour(s)",
-    "Man United : dernier match de championnat il y a 2 jour(s)",
+    "Man United : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -2170,7 +2171,7 @@
    {
     "m": "Cartons",
     "n": "Plus de 3,5 cartons",
-    "pc": 0.8194,
+    "pc": 0.8193,
     "k": "",
     "c": 0,
     "e": false
@@ -2251,13 +2252,13 @@
   "ext": "Venezia FC",
   "p": [
    0.5097,
-   0.2545,
-   0.2357
+   0.2546,
+   0.2358
   ],
   "fav": {
    "k": "1X",
    "n": "Torino ou nul (1X)",
-   "pc": 0.7642,
+   "pc": 0.7643,
    "c": 1.39,
    "e": true
   },
@@ -2273,7 +2274,7 @@
    {
     "m": "Double chance",
     "n": "Torino ou nul (1X)",
-    "pc": 0.7642,
+    "pc": 0.7643,
     "k": "1X",
     "c": 1.39,
     "e": true
@@ -2313,7 +2314,7 @@
    {
     "m": "Mi-temps",
     "n": "Égalité",
-    "pc": 0.4988,
+    "pc": 0.4987,
     "k": "",
     "c": 0,
     "e": false
@@ -2485,7 +2486,7 @@
    {
     "m": "Cartons",
     "n": "Plus de 3,5 cartons",
-    "pc": 0.6879,
+    "pc": 0.6878,
     "k": "",
     "c": 0,
     "e": false
@@ -2547,8 +2548,7 @@
     "Hull City : plus de 2,5 buts dans 4/10 matchs, les deux marquent dans 5/10"
    ],
    "vigil": [
-    "Sunderland : dernier match de championnat il y a 2 jour(s)",
-    "Hull City : dernier match de championnat il y a 3 jour(s)",
+    "Sunderland : dernier match de championnat il y a 3 jour(s)",
     "Match très indécis : prudence",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
@@ -2562,14 +2562,14 @@
   "dom": "Arsenal",
   "ext": "Ipswich Town",
   "p": [
-   0.8618,
-   0.0982,
+   0.8617,
+   0.0983,
    0.04
   ],
   "fav": {
    "k": "O25",
    "n": "Plus de 2,5 buts",
-   "pc": 0.6861,
+   "pc": 0.686,
    "c": 1.43,
    "e": false
   },
@@ -2577,7 +2577,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Arsenal (1)",
-    "pc": 0.8618,
+    "pc": 0.8617,
     "k": "1",
     "c": 1.19,
     "e": false
@@ -2593,7 +2593,7 @@
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
-    "pc": 0.6861,
+    "pc": 0.686,
     "k": "O25",
     "c": 1.43,
     "e": false
@@ -2617,7 +2617,7 @@
    {
     "m": "3 scores probables",
     "n": "3-0  ·  2-0  ·  4-0",
-    "pc": 0.361,
+    "pc": 0.3609,
     "k": "",
     "c": 0,
     "e": false
@@ -2625,7 +2625,7 @@
    {
     "m": "Mi-temps",
     "n": "Arsenal mène",
-    "pc": 0.6882,
+    "pc": 0.6881,
     "k": "",
     "c": 0,
     "e": false
@@ -2706,8 +2706,8 @@
     "Ipswich Town : plus de 2,5 buts dans 7/10 matchs, les deux marquent dans 4/10"
    ],
    "vigil": [
-    "Arsenal : dernier match de championnat il y a 2 jour(s)",
-    "Ipswich Town : dernier match de championnat il y a 2 jour(s)",
+    "Arsenal : dernier match de championnat il y a 3 jour(s)",
+    "Ipswich Town : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -2720,14 +2720,14 @@
   "dom": "Liverpool",
   "ext": "Coventry City",
   "p": [
-   0.7738,
-   0.1368,
-   0.0893
+   0.7737,
+   0.1369,
+   0.0894
   ],
   "fav": {
    "k": "O25",
    "n": "Plus de 2,5 buts",
-   "pc": 0.7131,
+   "pc": 0.713,
    "c": 1.35,
    "e": false
   },
@@ -2735,7 +2735,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Liverpool (1)",
-    "pc": 0.7738,
+    "pc": 0.7737,
     "k": "1",
     "c": 1.27,
     "e": false
@@ -2751,7 +2751,7 @@
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
-    "pc": 0.7131,
+    "pc": 0.713,
     "k": "O25",
     "c": 1.35,
     "e": false
@@ -2759,7 +2759,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.496,
+    "pc": 0.4961,
     "k": "U35",
     "c": 1.99,
     "e": false
@@ -2783,7 +2783,7 @@
    {
     "m": "Mi-temps",
     "n": "Liverpool mène",
-    "pc": 0.6093,
+    "pc": 0.6092,
     "k": "",
     "c": 0,
     "e": false
@@ -2791,7 +2791,7 @@
    {
     "m": "Corners",
     "n": "Plus de 9,5 corners",
-    "pc": 0.6411,
+    "pc": 0.641,
     "k": "",
     "c": 0,
     "e": false
@@ -2799,7 +2799,7 @@
    {
     "m": "Cartons",
     "n": "Moins de 3,5 cartons",
-    "pc": 0.5705,
+    "pc": 0.5704,
     "k": "",
     "c": 0,
     "e": false
@@ -2861,8 +2861,8 @@
     "Coventry City : plus de 2,5 buts dans 8/10 matchs, les deux marquent dans 7/10"
    ],
    "vigil": [
-    "Liverpool : dernier match de championnat il y a 2 jour(s)",
-    "Coventry City : dernier match de championnat il y a 2 jour(s)",
+    "Liverpool : dernier match de championnat il y a 3 jour(s)",
+    "Coventry City : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -3022,8 +3022,8 @@
     "Crystal Palace : plus de 2,5 buts dans 7/10 matchs, les deux marquent dans 8/10"
    ],
    "vigil": [
-    "Brentford : dernier match de championnat il y a 2 jour(s)",
-    "Crystal Palace : dernier match de championnat il y a 2 jour(s)",
+    "Brentford : dernier match de championnat il y a 3 jour(s)",
+    "Crystal Palace : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -3183,8 +3183,8 @@
     "Fulham : plus de 2,5 buts dans 5/10 matchs, les deux marquent dans 7/10"
    ],
    "vigil": [
-    "Nottingham : dernier match de championnat il y a 2 jour(s)",
-    "Fulham : dernier match de championnat il y a 2 jour(s)",
+    "Nottingham : dernier match de championnat il y a 3 jour(s)",
+    "Fulham : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -3244,7 +3244,7 @@
    {
     "m": "Les deux équipes marquent",
     "n": "Oui",
-    "pc": 0.5125,
+    "pc": 0.5126,
     "k": "BY",
     "c": 1.75,
     "e": false
@@ -3252,7 +3252,7 @@
    {
     "m": "3 scores probables",
     "n": "1-1  ·  1-0  ·  2-1",
-    "pc": 0.3263,
+    "pc": 0.3262,
     "k": "",
     "c": 0,
     "e": false
@@ -3521,7 +3521,7 @@
   "fav": {
    "k": "O25",
    "n": "Plus de 2,5 buts",
-   "pc": 0.7649,
+   "pc": 0.7648,
    "c": 0,
    "e": false
   },
@@ -3545,7 +3545,7 @@
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
-    "pc": 0.7649,
+    "pc": 0.7648,
     "k": "O25",
     "c": 0,
     "e": false
@@ -3553,7 +3553,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.4294,
+    "pc": 0.4296,
     "k": "U35",
     "c": 0,
     "e": false
@@ -3561,7 +3561,7 @@
    {
     "m": "Les deux équipes marquent",
     "n": "Oui",
-    "pc": 0.6971,
+    "pc": 0.697,
     "k": "BY",
     "c": 0,
     "e": false
@@ -3577,7 +3577,7 @@
    {
     "m": "Mi-temps",
     "n": "Roma mène",
-    "pc": 0.5183,
+    "pc": 0.5182,
     "k": "",
     "c": 0,
     "e": false
@@ -3585,7 +3585,7 @@
    {
     "m": "Corners",
     "n": "Plus de 9,5 corners",
-    "pc": 0.7207,
+    "pc": 0.7206,
     "k": "",
     "c": 0,
     "e": false
@@ -3593,7 +3593,7 @@
    {
     "m": "Cartons",
     "n": "Plus de 3,5 cartons",
-    "pc": 0.6416,
+    "pc": 0.6415,
     "k": "",
     "c": 0,
     "e": false
@@ -3817,8 +3817,8 @@
     "Aston Villa : plus de 2,5 buts dans 6/10 matchs, les deux marquent dans 6/10"
    ],
    "vigil": [
-    "Bournemouth : dernier match de championnat il y a 2 jour(s)",
-    "Aston Villa : dernier match de championnat il y a 2 jour(s)",
+    "Bournemouth : dernier match de championnat il y a 3 jour(s)",
+    "Aston Villa : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -3991,8 +3991,8 @@
   "ext": "Milan",
   "p": [
    0.2099,
-   0.2219,
-   0.5682
+   0.222,
+   0.5681
   ],
   "fav": {
    "k": "",
@@ -4005,7 +4005,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Milan (2)",
-    "pc": 0.5682,
+    "pc": 0.5681,
     "k": "2",
     "c": 1.89,
     "e": false
@@ -4021,7 +4021,7 @@
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
-    "pc": 0.5708,
+    "pc": 0.5707,
     "k": "O25",
     "c": 0,
     "e": false
@@ -4029,7 +4029,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.6532,
+    "pc": 0.6533,
     "k": "U35",
     "c": 0,
     "e": false
@@ -4149,14 +4149,14 @@
   "dom": "Toulouse",
   "ext": "Angers SCO",
   "p": [
-   0.6543,
+   0.6542,
    0.2053,
-   0.1404
+   0.1405
   ],
   "fav": {
    "k": "1",
    "n": "Victoire Toulouse (1)",
-   "pc": 0.6543,
+   "pc": 0.6542,
    "c": 1.55,
    "e": false
   },
@@ -4164,7 +4164,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Toulouse (1)",
-    "pc": 0.6543,
+    "pc": 0.6542,
     "k": "1",
     "c": 1.55,
     "e": false
@@ -4172,7 +4172,7 @@
    {
     "m": "Double chance",
     "n": "Toulouse ou nul (1X)",
-    "pc": 0.8596,
+    "pc": 0.8595,
     "k": "1X",
     "c": 1.16,
     "e": true
@@ -4228,7 +4228,7 @@
    {
     "m": "Cartons",
     "n": "Moins de 3,5 cartons",
-    "pc": 0.5371,
+    "pc": 0.537,
     "k": "",
     "c": 0,
     "e": false
@@ -4310,7 +4310,7 @@
   "p": [
    0.5444,
    0.2221,
-   0.2334
+   0.2335
   ],
   "fav": {
    "k": "",
@@ -4331,7 +4331,7 @@
    {
     "m": "Double chance",
     "n": "Pas de match nul (12)",
-    "pc": 0.7778,
+    "pc": 0.7779,
     "k": "12",
     "c": 1.33,
     "e": true
@@ -4467,8 +4467,8 @@
   "dom": "Espanyol",
   "ext": "Barça",
   "p": [
-   0.0974,
-   0.1487,
+   0.0975,
+   0.1488,
    0.7538
   ],
   "fav": {
@@ -4490,7 +4490,7 @@
    {
     "m": "Double chance",
     "n": "Barça ou nul (X2)",
-    "pc": 0.9025,
+    "pc": 0.9026,
     "k": "X2",
     "c": 1.03,
     "e": false
@@ -4506,7 +4506,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.5378,
+    "pc": 0.5379,
     "k": "U35",
     "c": 2.28,
     "e": false
@@ -4530,7 +4530,7 @@
    {
     "m": "Mi-temps",
     "n": "Barça mène",
-    "pc": 0.4675,
+    "pc": 0.4674,
     "k": "",
     "c": 0,
     "e": false
@@ -4657,7 +4657,7 @@
    {
     "m": "Buts (seuil 2,5)",
     "n": "Moins de 2,5 buts",
-    "pc": 0.5444,
+    "pc": 0.5443,
     "k": "U25",
     "c": 0,
     "e": false
@@ -4681,7 +4681,7 @@
    {
     "m": "3 scores probables",
     "n": "1-0  ·  1-1  ·  2-0",
-    "pc": 0.3394,
+    "pc": 0.3393,
     "k": "",
     "c": 0,
     "e": false
@@ -4784,9 +4784,9 @@
   "dom": "Troyes",
   "ext": "Stade Rennais",
   "p": [
-   0.2477,
+   0.2478,
    0.2256,
-   0.5267
+   0.5266
   ],
   "fav": {
    "k": "",
@@ -4799,7 +4799,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Stade Rennais (2)",
-    "pc": 0.5267,
+    "pc": 0.5266,
     "k": "2",
     "c": 2.06,
     "e": false
@@ -4847,7 +4847,7 @@
    {
     "m": "Mi-temps",
     "n": "Stade Rennais mène",
-    "pc": 0.4053,
+    "pc": 0.4052,
     "k": "",
     "c": 0,
     "e": false
@@ -5003,7 +5003,7 @@
    {
     "m": "Mi-temps",
     "n": "Inter mène",
-    "pc": 0.5901,
+    "pc": 0.59,
     "k": "",
     "c": 0,
     "e": false
@@ -5011,7 +5011,7 @@
    {
     "m": "Corners",
     "n": "Plus de 9,5 corners",
-    "pc": 0.5635,
+    "pc": 0.5634,
     "k": "",
     "c": 0,
     "e": false
@@ -5130,7 +5130,7 @@
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
-    "pc": 0.5705,
+    "pc": 0.5704,
     "k": "O25",
     "c": 0,
     "e": false
@@ -5405,8 +5405,8 @@
     "Newcastle : plus de 2,5 buts dans 6/10 matchs, les deux marquent dans 6/10"
    ],
    "vigil": [
-    "Chelsea : dernier match de championnat il y a 2 jour(s)",
-    "Newcastle : dernier match de championnat il y a 2 jour(s)",
+    "Chelsea : dernier match de championnat il y a 3 jour(s)",
+    "Newcastle : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -5419,7 +5419,7 @@
   "dom": "Como 1907",
   "ext": "Lecce",
   "p": [
-   0.7009,
+   0.7008,
    0.1932,
    0.106
   ],
@@ -5434,7 +5434,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Como 1907 (1)",
-    "pc": 0.7009,
+    "pc": 0.7008,
     "k": "1",
     "c": 1.29,
     "e": false
@@ -5442,7 +5442,7 @@
    {
     "m": "Double chance",
     "n": "Como 1907 ou nul (1X)",
-    "pc": 0.8941,
+    "pc": 0.894,
     "k": "1X",
     "c": 1.08,
     "e": true
@@ -5450,7 +5450,7 @@
    {
     "m": "Buts (seuil 2,5)",
     "n": "Moins de 2,5 buts",
-    "pc": 0.5024,
+    "pc": 0.5025,
     "k": "U25",
     "c": 0,
     "e": false
@@ -5466,7 +5466,7 @@
    {
     "m": "Les deux équipes marquent",
     "n": "Non",
-    "pc": 0.591,
+    "pc": 0.5909,
     "k": "BN",
     "c": 0,
     "e": false
@@ -5474,7 +5474,7 @@
    {
     "m": "3 scores probables",
     "n": "2-0  ·  1-0  ·  3-0",
-    "pc": 0.3811,
+    "pc": 0.381,
     "k": "",
     "c": 0,
     "e": false
@@ -5577,7 +5577,7 @@
   "dom": "Le Mans",
   "ext": "Olympique Lyon",
   "p": [
-   0.2921,
+   0.2922,
    0.2442,
    0.4637
   ],
@@ -5600,7 +5600,7 @@
    {
     "m": "Double chance",
     "n": "Pas de match nul (12)",
-    "pc": 0.7558,
+    "pc": 0.7559,
     "k": "12",
     "c": 1.36,
     "e": true
@@ -5656,7 +5656,7 @@
    {
     "m": "Cartons",
     "n": "Plus de 3,5 cartons",
-    "pc": 0.6773,
+    "pc": 0.6772,
     "k": "",
     "c": 0,
     "e": false
@@ -5889,8 +5889,8 @@
   "dom": "Real Madrid",
   "ext": "Getafe",
   "p": [
-   0.8148,
-   0.1314,
+   0.8147,
+   0.1315,
    0.0538
   ],
   "fav": {
@@ -5904,7 +5904,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Real Madrid (1)",
-    "pc": 0.8148,
+    "pc": 0.8147,
     "k": "1",
     "c": 1.1,
     "e": false
@@ -5936,7 +5936,7 @@
    {
     "m": "Les deux équipes marquent",
     "n": "Non",
-    "pc": 0.6357,
+    "pc": 0.6356,
     "k": "BN",
     "c": 0,
     "e": false
@@ -5960,7 +5960,7 @@
    {
     "m": "Corners",
     "n": "Plus de 9,5 corners",
-    "pc": 0.5329,
+    "pc": 0.5328,
     "k": "",
     "c": 0,
     "e": false
@@ -6048,9 +6048,9 @@
   "dom": "Paris FC",
   "ext": "Le Havre",
   "p": [
-   0.6385,
+   0.6384,
    0.212,
-   0.1495
+   0.1496
   ],
   "fav": {
    "k": "",
@@ -6063,7 +6063,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Paris FC (1)",
-    "pc": 0.6385,
+    "pc": 0.6384,
     "k": "1",
     "c": 1.37,
     "e": false
@@ -6071,7 +6071,7 @@
    {
     "m": "Double chance",
     "n": "Paris FC ou nul (1X)",
-    "pc": 0.8505,
+    "pc": 0.8504,
     "k": "1X",
     "c": 1.1,
     "e": true
@@ -6251,7 +6251,7 @@
    {
     "m": "Les deux équipes marquent",
     "n": "Oui",
-    "pc": 0.536,
+    "pc": 0.5361,
     "k": "BY",
     "c": 0,
     "e": false
@@ -6267,7 +6267,7 @@
    {
     "m": "Mi-temps",
     "n": "Égalité",
-    "pc": 0.4654,
+    "pc": 0.4653,
     "k": "",
     "c": 0,
     "e": false
@@ -6363,7 +6363,7 @@
   "dom": "Man City",
   "ext": "Tottenham",
   "p": [
-   0.6464,
+   0.6463,
    0.2006,
    0.1531
   ],
@@ -6378,7 +6378,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Man City (1)",
-    "pc": 0.6464,
+    "pc": 0.6463,
     "k": "1",
     "c": 1.73,
     "e": false
@@ -6386,7 +6386,7 @@
    {
     "m": "Double chance",
     "n": "Man City ou nul (1X)",
-    "pc": 0.847,
+    "pc": 0.8469,
     "k": "1X",
     "c": 1.24,
     "e": true
@@ -6426,7 +6426,7 @@
    {
     "m": "Mi-temps",
     "n": "Man City mène",
-    "pc": 0.5518,
+    "pc": 0.5517,
     "k": "",
     "c": 0,
     "e": false
@@ -6442,7 +6442,7 @@
    {
     "m": "Cartons",
     "n": "Plus de 3,5 cartons",
-    "pc": 0.6141,
+    "pc": 0.614,
     "k": "",
     "c": 0,
     "e": false
@@ -6510,8 +6510,6 @@
     "Tottenham : plus de 2,5 buts dans 1/10 matchs, les deux marquent dans 4/10"
    ],
    "vigil": [
-    "Man City : dernier match de championnat il y a 3 jour(s)",
-    "Tottenham : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -6524,8 +6522,8 @@
   "dom": "Parma",
   "ext": "Napoli",
   "p": [
-   0.1358,
-   0.2228,
+   0.1359,
+   0.2229,
    0.6413
   ],
   "fav": {
@@ -6547,7 +6545,7 @@
    {
     "m": "Double chance",
     "n": "Napoli ou nul (X2)",
-    "pc": 0.8641,
+    "pc": 0.8642,
     "k": "X2",
     "c": 1.12,
     "e": true
@@ -6682,9 +6680,9 @@
   "dom": "Málaga",
   "ext": "Elche",
   "p": [
-   0.2996,
+   0.2997,
    0.2421,
-   0.4583
+   0.4582
   ],
   "fav": {
    "k": "",
@@ -6697,7 +6695,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Elche (2)",
-    "pc": 0.4583,
+    "pc": 0.4582,
     "k": "2",
     "c": 2.77,
     "e": false
@@ -6737,7 +6735,7 @@
    {
     "m": "3 scores probables",
     "n": "1-1  ·  1-2  ·  0-1",
-    "pc": 0.2938,
+    "pc": 0.2937,
     "k": "",
     "c": 0,
     "e": false
@@ -6745,7 +6743,7 @@
    {
     "m": "Mi-temps",
     "n": "Elche mène",
-    "pc": 0.372,
+    "pc": 0.3719,
     "k": "",
     "c": 0,
     "e": false
@@ -6866,7 +6864,7 @@
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
-    "pc": 0.62,
+    "pc": 0.6199,
     "k": "O25",
     "c": 0,
     "e": false
@@ -6882,7 +6880,7 @@
    {
     "m": "Les deux équipes marquent",
     "n": "Oui",
-    "pc": 0.6267,
+    "pc": 0.6266,
     "k": "BY",
     "c": 0,
     "e": false
@@ -6890,7 +6888,7 @@
    {
     "m": "3 scores probables",
     "n": "1-1  ·  1-2  ·  0-1",
-    "pc": 0.27,
+    "pc": 0.2701,
     "k": "",
     "c": 0,
     "e": false
@@ -6898,7 +6896,7 @@
    {
     "m": "Mi-temps",
     "n": "Athletic mène",
-    "pc": 0.4159,
+    "pc": 0.4158,
     "k": "",
     "c": 0,
     "e": false
@@ -6906,7 +6904,7 @@
    {
     "m": "Corners",
     "n": "Plus de 9,5 corners",
-    "pc": 0.762,
+    "pc": 0.7619,
     "k": "",
     "c": 0,
     "e": false
@@ -7027,7 +7025,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.6223,
+    "pc": 0.6224,
     "k": "U35",
     "c": 0,
     "e": false
@@ -7035,7 +7033,7 @@
    {
     "m": "Les deux équipes marquent",
     "n": "Oui",
-    "pc": 0.6039,
+    "pc": 0.604,
     "k": "BY",
     "c": 0,
     "e": false
@@ -7051,7 +7049,7 @@
    {
     "m": "Mi-temps",
     "n": "PSG mène",
-    "pc": 0.4067,
+    "pc": 0.4066,
     "k": "",
     "c": 0,
     "e": false
@@ -7067,7 +7065,7 @@
    {
     "m": "Cartons",
     "n": "Moins de 3,5 cartons",
-    "pc": 0.649,
+    "pc": 0.6489,
     "k": "",
     "c": 0,
     "e": false
@@ -7154,7 +7152,7 @@
   "fav": {
    "k": "U35",
    "n": "Moins de 3,5 buts",
-   "pc": 0.7857,
+   "pc": 0.7856,
    "c": 0,
    "e": false
   },
@@ -7186,7 +7184,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.7857,
+    "pc": 0.7856,
     "k": "U35",
     "c": 0,
     "e": false
@@ -7309,7 +7307,7 @@
   "p": [
    0.4994,
    0.2465,
-   0.254
+   0.2541
   ],
   "fav": {
    "k": "",
@@ -7330,7 +7328,7 @@
    {
     "m": "Double chance",
     "n": "Pas de match nul (12)",
-    "pc": 0.7534,
+    "pc": 0.7535,
     "k": "12",
     "c": 1.34,
     "e": true
@@ -7491,7 +7489,7 @@
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
-    "pc": 0.5583,
+    "pc": 0.5582,
     "k": "O25",
     "c": 0,
     "e": false
@@ -7690,7 +7688,7 @@
    {
     "m": "Corners",
     "n": "Moins de 9,5 corners",
-    "pc": 0.7113,
+    "pc": 0.7112,
     "k": "",
     "c": 0,
     "e": false
@@ -7778,14 +7776,14 @@
   "dom": "Venezia FC",
   "ext": "Roma",
   "p": [
-   0.1268,
+   0.1269,
    0.191,
-   0.6822
+   0.6821
   ],
   "fav": {
    "k": "2",
    "n": "Victoire Roma (2)",
-   "pc": 0.6822,
+   "pc": 0.6821,
    "c": 1.57,
    "e": false
   },
@@ -7793,7 +7791,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Roma (2)",
-    "pc": 0.6822,
+    "pc": 0.6821,
     "k": "2",
     "c": 1.57,
     "e": false
@@ -7801,7 +7799,7 @@
    {
     "m": "Double chance",
     "n": "Roma ou nul (X2)",
-    "pc": 0.8732,
+    "pc": 0.8731,
     "k": "X2",
     "c": 1.18,
     "e": true
@@ -7825,7 +7823,7 @@
    {
     "m": "Les deux équipes marquent",
     "n": "Non",
-    "pc": 0.5187,
+    "pc": 0.5186,
     "k": "BN",
     "c": 0,
     "e": false
@@ -7841,7 +7839,7 @@
    {
     "m": "Mi-temps",
     "n": "Roma mène",
-    "pc": 0.4886,
+    "pc": 0.4885,
     "k": "",
     "c": 0,
     "e": false
@@ -7935,7 +7933,7 @@
   "ext": "Brentford",
   "p": [
    0.6508,
-   0.206,
+   0.2061,
    0.1431
   ],
   "fav": {
@@ -7957,7 +7955,7 @@
    {
     "m": "Double chance",
     "n": "Arsenal ou nul (1X)",
-    "pc": 0.8568,
+    "pc": 0.8569,
     "k": "1X",
     "c": 1.18,
     "e": true
@@ -8081,8 +8079,8 @@
     "Brentford : plus de 2,5 buts dans 4/10 matchs, les deux marquent dans 4/10"
    ],
    "vigil": [
-    "Arsenal : dernier match de championnat il y a 2 jour(s)",
-    "Brentford : dernier match de championnat il y a 2 jour(s)",
+    "Arsenal : dernier match de championnat il y a 3 jour(s)",
+    "Brentford : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -8238,8 +8236,7 @@
     "Hull City : plus de 2,5 buts dans 4/10 matchs, les deux marquent dans 5/10"
    ],
    "vigil": [
-    "Nottingham : dernier match de championnat il y a 2 jour(s)",
-    "Hull City : dernier match de championnat il y a 3 jour(s)",
+    "Nottingham : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -8252,7 +8249,7 @@
   "dom": "Everton",
   "ext": "Aston Villa",
   "p": [
-   0.3177,
+   0.3178,
    0.2528,
    0.4294
   ],
@@ -8275,7 +8272,7 @@
    {
     "m": "Double chance",
     "n": "Pas de match nul (12)",
-    "pc": 0.7471,
+    "pc": 0.7472,
     "k": "12",
     "c": 1.35,
     "e": true
@@ -8399,8 +8396,7 @@
     "Aston Villa : plus de 2,5 buts dans 6/10 matchs, les deux marquent dans 6/10"
    ],
    "vigil": [
-    "Everton : dernier match de championnat il y a 3 jour(s)",
-    "Aston Villa : dernier match de championnat il y a 2 jour(s)",
+    "Aston Villa : dernier match de championnat il y a 3 jour(s)",
     "Match très indécis : prudence",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
@@ -8416,7 +8412,7 @@
   "p": [
    0.5041,
    0.2426,
-   0.2533
+   0.2534
   ],
   "fav": {
    "k": "",
@@ -8437,7 +8433,7 @@
    {
     "m": "Double chance",
     "n": "Pas de match nul (12)",
-    "pc": 0.7574,
+    "pc": 0.7575,
     "k": "12",
     "c": 1.27,
     "e": true
@@ -8493,7 +8489,7 @@
    {
     "m": "Cartons",
     "n": "Plus de 3,5 cartons",
-    "pc": 0.6658,
+    "pc": 0.6657,
     "k": "",
     "c": 0,
     "e": false
@@ -8561,8 +8557,7 @@
     "Bournemouth : plus de 2,5 buts dans 3/10 matchs, les deux marquent dans 4/10"
    ],
    "vigil": [
-    "Brighton Hove : dernier match de championnat il y a 3 jour(s)",
-    "Bournemouth : dernier match de championnat il y a 2 jour(s)",
+    "Bournemouth : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -8576,8 +8571,8 @@
   "ext": "Fiorentina",
   "p": [
    0.5648,
-   0.2275,
-   0.2076
+   0.2276,
+   0.2077
   ],
   "fav": {
    "k": "",
@@ -8598,7 +8593,7 @@
    {
     "m": "Double chance",
     "n": "Milan ou nul (1X)",
-    "pc": 0.7923,
+    "pc": 0.7924,
     "k": "1X",
     "c": 1.26,
     "e": true
@@ -8734,7 +8729,7 @@
   "dom": "Sunderland",
   "ext": "Liverpool",
   "p": [
-   0.2068,
+   0.2069,
    0.238,
    0.5551
   ],
@@ -8781,7 +8776,7 @@
    {
     "m": "Les deux équipes marquent",
     "n": "Oui",
-    "pc": 0.5028,
+    "pc": 0.5029,
     "k": "BY",
     "c": 0,
     "e": false
@@ -8879,8 +8874,8 @@
     "Liverpool : plus de 2,5 buts dans 6/10 matchs, les deux marquent dans 6/10"
    ],
    "vigil": [
-    "Sunderland : dernier match de championnat il y a 2 jour(s)",
-    "Liverpool : dernier match de championnat il y a 2 jour(s)",
+    "Sunderland : dernier match de championnat il y a 3 jour(s)",
+    "Liverpool : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -8893,14 +8888,14 @@
   "dom": "Juventus",
   "ext": "Torino",
   "p": [
-   0.656,
+   0.6559,
    0.2071,
    0.1369
   ],
   "fav": {
    "k": "1",
    "n": "Victoire Juventus (1)",
-   "pc": 0.656,
+   "pc": 0.6559,
    "c": 1.54,
    "e": false
   },
@@ -8908,7 +8903,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Juventus (1)",
-    "pc": 0.656,
+    "pc": 0.6559,
     "k": "1",
     "c": 1.54,
     "e": false
@@ -8916,7 +8911,7 @@
    {
     "m": "Double chance",
     "n": "Juventus ou nul (1X)",
-    "pc": 0.8631,
+    "pc": 0.863,
     "k": "1X",
     "c": 1.15,
     "e": true
@@ -8948,7 +8943,7 @@
    {
     "m": "3 scores probables",
     "n": "1-0  ·  2-0  ·  1-1",
-    "pc": 0.3532,
+    "pc": 0.3531,
     "k": "",
     "c": 0,
     "e": false
@@ -9053,13 +9048,13 @@
   "ext": "Bologna",
   "p": [
    0.3825,
-   0.2231,
-   0.3944
+   0.2232,
+   0.3943
   ],
   "fav": {
    "k": "BY",
    "n": "Oui",
-   "pc": 0.6812,
+   "pc": 0.6811,
    "c": 0,
    "e": false
   },
@@ -9067,7 +9062,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Match indécis : pas de vainqueur conseillé",
-    "pc": 0.3944,
+    "pc": 0.3943,
     "k": "",
     "c": 0,
     "e": false
@@ -9075,7 +9070,7 @@
    {
     "m": "Double chance",
     "n": "Pas de match nul (12)",
-    "pc": 0.7769,
+    "pc": 0.7768,
     "k": "12",
     "c": 1.31,
     "e": true
@@ -9083,7 +9078,7 @@
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
-    "pc": 0.6773,
+    "pc": 0.6772,
     "k": "O25",
     "c": 0,
     "e": false
@@ -9091,7 +9086,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.5388,
+    "pc": 0.5389,
     "k": "U35",
     "c": 0,
     "e": false
@@ -9099,7 +9094,7 @@
    {
     "m": "Les deux équipes marquent",
     "n": "Oui",
-    "pc": 0.6812,
+    "pc": 0.6811,
     "k": "BY",
     "c": 0,
     "e": false
@@ -9107,7 +9102,7 @@
    {
     "m": "3 scores probables",
     "n": "1-1  ·  1-2  ·  2-1",
-    "pc": 0.2549,
+    "pc": 0.255,
     "k": "",
     "c": 0,
     "e": false
@@ -9123,7 +9118,7 @@
    {
     "m": "Corners",
     "n": "Plus de 9,5 corners",
-    "pc": 0.7021,
+    "pc": 0.7019,
     "k": "",
     "c": 0,
     "e": false
@@ -9131,7 +9126,7 @@
    {
     "m": "Cartons",
     "n": "Plus de 3,5 cartons",
-    "pc": 0.6478,
+    "pc": 0.6477,
     "k": "",
     "c": 0,
     "e": false
@@ -9240,7 +9235,7 @@
    {
     "m": "Buts (seuil 2,5)",
     "n": "Moins de 2,5 buts",
-    "pc": 0.6285,
+    "pc": 0.6284,
     "k": "U25",
     "c": 0,
     "e": false
@@ -9370,7 +9365,7 @@
   "p": [
    0.2936,
    0.251,
-   0.4554
+   0.4553
   ],
   "fav": {
    "k": "",
@@ -9383,7 +9378,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Como 1907 (2)",
-    "pc": 0.4554,
+    "pc": 0.4553,
     "k": "2",
     "c": 2.17,
     "e": false
@@ -9391,7 +9386,7 @@
    {
     "m": "Double chance",
     "n": "Pas de match nul (12)",
-    "pc": 0.749,
+    "pc": 0.7489,
     "k": "12",
     "c": 1.31,
     "e": true
@@ -9439,7 +9434,7 @@
    {
     "m": "Corners",
     "n": "Moins de 9,5 corners",
-    "pc": 0.6252,
+    "pc": 0.6251,
     "k": "",
     "c": 0,
     "e": false
@@ -9597,7 +9592,7 @@
    {
     "m": "Corners",
     "n": "Moins de 9,5 corners",
-    "pc": 0.6493,
+    "pc": 0.6492,
     "k": "",
     "c": 0,
     "e": false
@@ -9605,7 +9600,7 @@
    {
     "m": "Cartons",
     "n": "Moins de 3,5 cartons",
-    "pc": 0.5896,
+    "pc": 0.5895,
     "k": "",
     "c": 0,
     "e": false
@@ -9669,8 +9664,8 @@
     "Coventry City : plus de 2,5 buts dans 8/10 matchs, les deux marquent dans 7/10"
    ],
    "vigil": [
-    "Ipswich Town : dernier match de championnat il y a 2 jour(s)",
-    "Coventry City : dernier match de championnat il y a 2 jour(s)",
+    "Ipswich Town : dernier match de championnat il y a 3 jour(s)",
+    "Coventry City : dernier match de championnat il y a 3 jour(s)",
     "Match très indécis : prudence",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
@@ -9715,7 +9710,7 @@
    {
     "m": "Buts (seuil 2,5)",
     "n": "Moins de 2,5 buts",
-    "pc": 0.5245,
+    "pc": 0.5244,
     "k": "U25",
     "c": 0,
     "e": false
@@ -9831,8 +9826,7 @@
     "Tottenham : plus de 2,5 buts dans 1/10 matchs, les deux marquent dans 4/10"
    ],
    "vigil": [
-    "Fulham : dernier match de championnat il y a 2 jour(s)",
-    "Tottenham : dernier match de championnat il y a 3 jour(s)",
+    "Fulham : dernier match de championnat il y a 3 jour(s)",
     "Match très indécis : prudence",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
@@ -9877,7 +9871,7 @@
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
-    "pc": 0.6261,
+    "pc": 0.626,
     "k": "O25",
     "c": 0,
     "e": false
@@ -9885,7 +9879,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.5961,
+    "pc": 0.5962,
     "k": "U35",
     "c": 0,
     "e": false
@@ -9925,7 +9919,7 @@
    {
     "m": "Cartons",
     "n": "Plus de 3,5 cartons",
-    "pc": 0.7109,
+    "pc": 0.7108,
     "k": "",
     "c": 0,
     "e": false
@@ -9993,8 +9987,8 @@
     "Chelsea : plus de 2,5 buts dans 7/10 matchs, les deux marquent dans 5/10"
    ],
    "vigil": [
-    "Crystal Palace : dernier match de championnat il y a 2 jour(s)",
-    "Chelsea : dernier match de championnat il y a 2 jour(s)",
+    "Crystal Palace : dernier match de championnat il y a 3 jour(s)",
+    "Chelsea : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -10078,7 +10072,7 @@
    {
     "m": "Corners",
     "n": "Moins de 9,5 corners",
-    "pc": 0.5729,
+    "pc": 0.5728,
     "k": "",
     "c": 0,
     "e": false
@@ -10205,7 +10199,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.7252,
+    "pc": 0.7251,
     "k": "U35",
     "c": 0,
     "e": false
@@ -10313,8 +10307,6 @@
     "Man City : plus de 2,5 buts dans 5/10 matchs, les deux marquent dans 7/10"
    ],
    "vigil": [
-    "Leeds United : dernier match de championnat il y a 3 jour(s)",
-    "Man City : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -10487,9 +10479,9 @@
   "dom": "Napoli",
   "ext": "Cagliari",
   "p": [
-   0.6597,
+   0.6596,
    0.2113,
-   0.129
+   0.1291
   ],
   "fav": {
    "k": "U35",
@@ -10502,7 +10494,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Napoli (1)",
-    "pc": 0.6597,
+    "pc": 0.6596,
     "k": "1",
     "c": 1.44,
     "e": false
@@ -10510,7 +10502,7 @@
    {
     "m": "Double chance",
     "n": "Napoli ou nul (1X)",
-    "pc": 0.871,
+    "pc": 0.8709,
     "k": "1X",
     "c": 1.12,
     "e": true
@@ -10701,7 +10693,7 @@
    {
     "m": "3 scores probables",
     "n": "1-1  ·  2-1  ·  1-0",
-    "pc": 0.2658,
+    "pc": 0.2659,
     "k": "",
     "c": 0,
     "e": false
@@ -10793,8 +10785,8 @@
     "Newcastle : plus de 2,5 buts dans 6/10 matchs, les deux marquent dans 6/10"
    ],
    "vigil": [
-    "Man United : dernier match de championnat il y a 2 jour(s)",
-    "Newcastle : dernier match de championnat il y a 2 jour(s)",
+    "Man United : dernier match de championnat il y a 3 jour(s)",
+    "Newcastle : dernier match de championnat il y a 3 jour(s)",
     "Blessés, suspendus et compositions : non pris en compte par le calcul"
    ]
   },
@@ -10807,14 +10799,14 @@
   "dom": "Dortmund",
   "ext": "Mainz",
   "p": [
-   0.6372,
+   0.6371,
    0.1959,
    0.1669
   ],
   "fav": {
    "k": "1X",
    "n": "Dortmund ou nul (1X)",
-   "pc": 0.8331,
+   "pc": 0.833,
    "c": 0,
    "e": false
   },
@@ -10822,7 +10814,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Dortmund (1)",
-    "pc": 0.6372,
+    "pc": 0.6371,
     "k": "1",
     "c": 0,
     "e": false
@@ -10830,7 +10822,7 @@
    {
     "m": "Double chance",
     "n": "Dortmund ou nul (1X)",
-    "pc": 0.8331,
+    "pc": 0.833,
     "k": "1X",
     "c": 0,
     "e": false
@@ -10997,7 +10989,7 @@
    {
     "m": "Buts (seuil 2,5)",
     "n": "Moins de 2,5 buts",
-    "pc": 0.6483,
+    "pc": 0.6482,
     "k": "U25",
     "c": 0,
     "e": false
@@ -11013,7 +11005,7 @@
    {
     "m": "Les deux équipes marquent",
     "n": "Non",
-    "pc": 0.5892,
+    "pc": 0.5891,
     "k": "BN",
     "c": 0,
     "e": false
@@ -11021,7 +11013,7 @@
    {
     "m": "3 scores probables",
     "n": "1-0  ·  1-1  ·  0-0",
-    "pc": 0.404,
+    "pc": 0.4039,
     "k": "",
     "c": 0,
     "e": false
@@ -11124,14 +11116,14 @@
   "dom": "Atleti",
   "ext": "Santander",
   "p": [
-   0.7643,
+   0.7642,
    0.1354,
-   0.1003
+   0.1004
   ],
   "fav": {
    "k": "O25",
    "n": "Plus de 2,5 buts",
-   "pc": 0.7612,
+   "pc": 0.7611,
    "c": 0,
    "e": false
   },
@@ -11139,7 +11131,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Atleti (1)",
-    "pc": 0.7643,
+    "pc": 0.7642,
     "k": "1",
     "c": 1.24,
     "e": false
@@ -11147,7 +11139,7 @@
    {
     "m": "Double chance",
     "n": "Atleti ou nul (1X)",
-    "pc": 0.8997,
+    "pc": 0.8996,
     "k": "1X",
     "c": 1.07,
     "e": true
@@ -11155,7 +11147,7 @@
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
-    "pc": 0.7612,
+    "pc": 0.7611,
     "k": "O25",
     "c": 0,
     "e": false
@@ -11163,7 +11155,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.4345,
+    "pc": 0.4346,
     "k": "U35",
     "c": 0,
     "e": false
@@ -11179,7 +11171,7 @@
    {
     "m": "3 scores probables",
     "n": "2-1  ·  3-1  ·  2-0",
-    "pc": 0.2466,
+    "pc": 0.2467,
     "k": "",
     "c": 0,
     "e": false
@@ -11187,7 +11179,7 @@
    {
     "m": "Mi-temps",
     "n": "Atleti mène",
-    "pc": 0.6619,
+    "pc": 0.6617,
     "k": "",
     "c": 0,
     "e": false
@@ -11195,7 +11187,7 @@
    {
     "m": "Corners",
     "n": "Plus de 9,5 corners",
-    "pc": 0.8363,
+    "pc": 0.8362,
     "k": "",
     "c": 0,
     "e": false
@@ -11277,14 +11269,14 @@
   "dom": "Monza",
   "ext": "Frosinone",
   "p": [
-   0.2863,
+   0.2864,
    0.1978,
-   0.5159
+   0.5158
   ],
   "fav": {
    "k": "O25",
    "n": "Plus de 2,5 buts",
-   "pc": 0.7686,
+   "pc": 0.7684,
    "c": 0,
    "e": false
   },
@@ -11292,7 +11284,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Frosinone (2)",
-    "pc": 0.5159,
+    "pc": 0.5158,
     "k": "2",
     "c": 0,
     "e": false
@@ -11308,7 +11300,7 @@
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
-    "pc": 0.7686,
+    "pc": 0.7684,
     "k": "O25",
     "c": 0,
     "e": false
@@ -11316,7 +11308,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.4246,
+    "pc": 0.4247,
     "k": "U35",
     "c": 0,
     "e": false
@@ -11324,14 +11316,14 @@
    {
     "m": "Les deux équipes marquent",
     "n": "Oui",
-    "pc": 0.7408,
+    "pc": 0.7407,
     "k": "BY",
     "c": 0,
     "e": false
    },
    {
     "m": "3 scores probables",
-    "n": "1-2  ·  2-2  ·  1-1",
+    "n": "1-2  ·  1-1  ·  2-2",
     "pc": 0.2214,
     "k": "",
     "c": 0,
@@ -11340,7 +11332,7 @@
    {
     "m": "Mi-temps",
     "n": "Frosinone mène",
-    "pc": 0.4951,
+    "pc": 0.495,
     "k": "",
     "c": 0,
     "e": false
@@ -11348,7 +11340,7 @@
    {
     "m": "Corners",
     "n": "Plus de 9,5 corners",
-    "pc": 0.6117,
+    "pc": 0.6116,
     "k": "",
     "c": 0,
     "e": false
@@ -11416,7 +11408,7 @@
    ],
    "scenario": [
     "Buts attendus : 1,7 - 2,3",
-    "Scores les plus probables : 1-2 (8 %) · 2-2 (7 %) · 1-1 (7 %)",
+    "Scores les plus probables : 1-2 (8 %) · 1-1 (7 %) · 2-2 (7 %)",
     "Monza : plus de 2,5 buts dans 8/10 matchs, les deux marquent dans 5/10",
     "Frosinone : plus de 2,5 buts dans 8/10 matchs, les deux marquent dans 7/10"
    ],
@@ -11600,7 +11592,7 @@
   "fav": {
    "k": "O25",
    "n": "Plus de 2,5 buts",
-   "pc": 0.703,
+   "pc": 0.7029,
    "c": 0,
    "e": false
   },
@@ -11624,7 +11616,7 @@
    {
     "m": "Plus de buts",
     "n": "Plus de 2,5 buts",
-    "pc": 0.703,
+    "pc": 0.7029,
     "k": "O25",
     "c": 0,
     "e": false
@@ -11632,7 +11624,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.5083,
+    "pc": 0.5084,
     "k": "U35",
     "c": 0,
     "e": false
@@ -11664,7 +11656,7 @@
    {
     "m": "Corners",
     "n": "Plus de 9,5 corners",
-    "pc": 0.7715,
+    "pc": 0.7714,
     "k": "",
     "c": 0,
     "e": false
@@ -11785,7 +11777,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.5039,
+    "pc": 0.504,
     "k": "U35",
     "c": 0,
     "e": false
@@ -11905,7 +11897,7 @@
   "dom": "SC Paderborn",
   "ext": "RB Leipzig",
   "p": [
-   0.251,
+   0.2511,
    0.2095,
    0.5395
   ],
@@ -11928,7 +11920,7 @@
    {
     "m": "Double chance",
     "n": "Pas de match nul (12)",
-    "pc": 0.7905,
+    "pc": 0.7906,
     "k": "12",
     "c": 0,
     "e": false
@@ -11944,7 +11936,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.5371,
+    "pc": 0.5372,
     "k": "U35",
     "c": 0,
     "e": false
@@ -11984,7 +11976,7 @@
    {
     "m": "Cartons",
     "n": "Moins de 3,5 cartons",
-    "pc": 0.69,
+    "pc": 0.6899,
     "k": "",
     "c": 0,
     "e": false
@@ -12058,14 +12050,14 @@
   "dom": "Frankfurt",
   "ext": "Schalke",
   "p": [
-   0.6433,
+   0.6432,
    0.1933,
-   0.1634
+   0.1635
   ],
   "fav": {
    "k": "1X",
    "n": "Frankfurt ou nul (1X)",
-   "pc": 0.8366,
+   "pc": 0.8365,
    "c": 0,
    "e": false
   },
@@ -12073,7 +12065,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Frankfurt (1)",
-    "pc": 0.6433,
+    "pc": 0.6432,
     "k": "1",
     "c": 0,
     "e": false
@@ -12081,7 +12073,7 @@
    {
     "m": "Double chance",
     "n": "Frankfurt ou nul (1X)",
-    "pc": 0.8366,
+    "pc": 0.8365,
     "k": "1X",
     "c": 0,
     "e": false
@@ -12113,7 +12105,7 @@
    {
     "m": "3 scores probables",
     "n": "2-1  ·  2-0  ·  1-1",
-    "pc": 0.2835,
+    "pc": 0.2834,
     "k": "",
     "c": 0,
     "e": false
@@ -12121,7 +12113,7 @@
    {
     "m": "Mi-temps",
     "n": "Frankfurt mène",
-    "pc": 0.4481,
+    "pc": 0.448,
     "k": "",
     "c": 0,
     "e": false
@@ -12137,7 +12129,7 @@
    {
     "m": "Cartons",
     "n": "Moins de 3,5 cartons",
-    "pc": 0.5486,
+    "pc": 0.5485,
     "k": "",
     "c": 0,
     "e": false
@@ -12285,7 +12277,7 @@
    {
     "m": "Corners",
     "n": "Plus de 9,5 corners",
-    "pc": 0.7639,
+    "pc": 0.7638,
     "k": "",
     "c": 0,
     "e": false
@@ -12527,9 +12519,9 @@
   "dom": "M'gladbach",
   "ext": "Bayern",
   "p": [
-   0.0881,
-   0.1231,
-   0.7888
+   0.0882,
+   0.1232,
+   0.7887
   ],
   "fav": {
    "k": "X2",
@@ -12542,7 +12534,7 @@
    {
     "m": "Résultat 1X2",
     "n": "Victoire Bayern (2)",
-    "pc": 0.7888,
+    "pc": 0.7887,
     "k": "2",
     "c": 0,
     "e": false
@@ -12566,7 +12558,7 @@
    {
     "m": "Moins de buts",
     "n": "Moins de 3,5 buts",
-    "pc": 0.4012,
+    "pc": 0.4013,
     "k": "U35",
     "c": 0,
     "e": false
@@ -12574,7 +12566,7 @@
    {
     "m": "Les deux équipes marquent",
     "n": "Oui",
-    "pc": 0.6134,
+    "pc": 0.6135,
     "k": "BY",
     "c": 0,
     "e": false
@@ -12590,7 +12582,7 @@
    {
     "m": "Mi-temps",
     "n": "Bayern mène",
-    "pc": 0.5255,
+    "pc": 0.5254,
     "k": "",
     "c": 0,
     "e": false
@@ -12749,7 +12741,7 @@
    {
     "m": "Mi-temps",
     "n": "Égalité",
-    "pc": 0.4547,
+    "pc": 0.4546,
     "k": "",
     "c": 0,
     "e": false
@@ -12757,7 +12749,7 @@
    {
     "m": "Corners",
     "n": "Moins de 9,5 corners",
-    "pc": 0.6092,
+    "pc": 0.6091,
     "k": "",
     "c": 0,
     "e": false
@@ -12846,8 +12838,8 @@
   "ext": "Levante",
   "p": [
    0.8593,
-   0.0943,
-   0.0463
+   0.0944,
+   0.0464
   ],
   "fav": {
    "k": "O25",
@@ -12868,7 +12860,7 @@
    {
     "m": "Double chance",
     "n": "Real Madrid ou nul (1X)",
-    "pc": 0.9536,
+    "pc": 0.9537,
     "k": "1X",
     "c": 1.01,
     "e": true
@@ -12983,7 +12975,7 @@
     "23/09/2025   Levante 1 - 4 Real Madrid"
    ],
    "scenario": [
-    "Buts attendus : 3,3 - 0,7",
+    "Buts attendus : 3,2 - 0,7",
     "Scores les plus probables : 3-0 (11 %) · 2-0 (10 %) · 4-0 (9 %)",
     "Real Madrid : plus de 2,5 buts dans 9/10 matchs, les deux marquent dans 5/10",
     "Levante : plus de 2,5 buts dans 5/10 matchs, les deux marquent dans 7/10"
@@ -12994,5 +12986,1903 @@
   },
   "ld": "https://crests.football-data.org/86.png",
   "le": "https://crests.football-data.org/88.png"
+ },
+ "558457": {
+  "date": "2027-01-10T11:30:00Z",
+  "ligue": "SA",
+  "dom": "Como 1907",
+  "ext": "Lazio",
+  "p": [
+   0.4837,
+   0.2575,
+   0.2588
+  ],
+  "fav": {
+   "k": "U35",
+   "n": "Moins de 3,5 buts",
+   "pc": 0.7459,
+   "c": 0,
+   "e": false
+  },
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Como 1907 (1)",
+    "pc": 0.4837,
+    "k": "1",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7425,
+    "k": "12",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.53,
+    "k": "U25",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7459,
+    "k": "U35",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5039,
+    "k": "BY",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-0  ·  2-1",
+    "pc": 0.3331,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4337,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.6182,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.7315,
+    "k": "",
+    "c": 0,
+    "e": false
+   }
+  ],
+  "a": {
+   "texte": "Les deux équipes ont une forme proche. Notre calcul donne l'avantage à Como 1907.",
+   "conf": "Moyenne",
+   "comp": [
+    [
+     "Points par match",
+     2.2,
+     2.6
+    ],
+    [
+     "Buts marqués",
+     1.7,
+     2.9
+    ],
+    [
+     "Buts encaissés",
+     0.8,
+     1.1
+    ],
+    [
+     "Tirs cadrés",
+     4.9,
+     5.2
+    ],
+    [
+     "Tous les tirs",
+     14.2,
+     14.0
+    ],
+    [
+     "Corners",
+     5.8,
+     5.5
+    ],
+    [
+     "Cartons",
+     0.9,
+     1.6
+    ]
+   ],
+   "lieu": [
+    "Como 1907 à domicile (10 matchs) : 7 V, 2 N, 1 D",
+    "Lazio à l'extérieur (10 matchs) : 8 V, 1 N, 1 D"
+   ],
+   "rang": [
+    "Como 1907 : 5e, 33 points en 16 matchs",
+    "Lazio : 1e, 42 points en 16 matchs"
+   ],
+   "face": [
+    "19/01/2026   Lazio 0 - 3 Como 1907",
+    "24/08/2025   Como 1907 2 - 0 Lazio",
+    "10/01/2025   Lazio 1 - 1 Como 1907",
+    "31/10/2024   Como 1907 1 - 5 Lazio"
+   ],
+   "scenario": [
+    "Buts attendus : 1,5 - 1,0",
+    "Scores les plus probables : 1-1 (12 %) · 1-0 (12 %) · 2-1 (9 %)",
+    "Como 1907 : plus de 2,5 buts dans 4/10 matchs, les deux marquent dans 4/10",
+    "Lazio : plus de 2,5 buts dans 9/10 matchs, les deux marquent dans 8/10"
+   ],
+   "vigil": [
+    "Blessés, suspendus et compositions : non pris en compte par le calcul"
+   ]
+  },
+  "ld": "https://crests.football-data.org/7397.png",
+  "le": "https://crests.football-data.org/110.png"
+ },
+ "564814": {
+  "date": "2027-01-10T13:00:00Z",
+  "ligue": "PD",
+  "dom": "Alavés",
+  "ext": "Real Sociedad",
+  "p": [
+   0.4687,
+   0.2437,
+   0.2876
+  ],
+  "fav": {
+   "k": "",
+   "n": "Aucun pari sûr sur ce match",
+   "pc": 0,
+   "c": 0,
+   "e": false
+  },
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Alavés (1)",
+    "pc": 0.4687,
+    "k": "1",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7563,
+    "k": "12",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5463,
+    "k": "O25",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6771,
+    "k": "U35",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.57,
+    "k": "BY",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  2-1  ·  1-0",
+    "pc": 0.3013,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4332,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5843,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.7685,
+    "k": "",
+    "c": 0,
+    "e": false
+   }
+  ],
+  "a": {
+   "texte": "Les deux équipes ont une forme proche. Alavés encaisse souvent. Real Sociedad encaisse souvent. Notre calcul donne l'avantage à Alavés.",
+   "conf": "Moyenne",
+   "comp": [
+    [
+     "Points par match",
+     1.3,
+     1.2
+    ],
+    [
+     "Buts marqués",
+     1.6,
+     1.6
+    ],
+    [
+     "Buts encaissés",
+     1.8,
+     2.2
+    ],
+    [
+     "Tirs cadrés",
+     4.7,
+     5.0
+    ],
+    [
+     "Tous les tirs",
+     13.7,
+     16.4
+    ],
+    [
+     "Corners",
+     4.4,
+     6.2
+    ],
+    [
+     "Cartons",
+     2.8,
+     2.2
+    ]
+   ],
+   "lieu": [
+    "Alavés à domicile (10 matchs) : 5 V, 2 N, 3 D",
+    "Real Sociedad à l'extérieur (10 matchs) : 3 V, 1 N, 6 D"
+   ],
+   "rang": [
+    "Alavés : 9e, 24 points en 17 matchs",
+    "Real Sociedad : 8e, 25 points en 18 matchs"
+   ],
+   "face": [
+    "11/04/2026   Real Sociedad 3 - 3 Alavés",
+    "06/12/2025   Alavés 1 - 0 Real Sociedad",
+    "23/04/2025   Alavés 1 - 0 Real Sociedad",
+    "28/08/2024   Real Sociedad 1 - 2 Alavés",
+    "31/03/2024   Alavés 0 - 1 Real Sociedad"
+   ],
+   "scenario": [
+    "Buts attendus : 1,6 - 1,2",
+    "Scores les plus probables : 1-1 (11 %) · 2-1 (9 %) · 1-0 (9 %)",
+    "Alavés : plus de 2,5 buts dans 7/10 matchs, les deux marquent dans 8/10",
+    "Real Sociedad : plus de 2,5 buts dans 8/10 matchs, les deux marquent dans 6/10"
+   ],
+   "vigil": [
+    "Blessés, suspendus et compositions : non pris en compte par le calcul"
+   ]
+  },
+  "ld": "https://crests.football-data.org/263.png",
+  "le": "https://crests.football-data.org/92.png"
+ },
+ "558454": {
+  "date": "2027-01-10T14:00:00Z",
+  "ligue": "SA",
+  "dom": "Parma",
+  "ext": "Venezia FC",
+  "p": [
+   0.38,
+   0.2886,
+   0.3314
+  ],
+  "fav": {
+   "k": "U35",
+   "n": "Moins de 3,5 buts",
+   "pc": 0.8137,
+   "c": 0,
+   "e": false
+  },
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.38,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7114,
+    "k": "12",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.615,
+    "k": "U25",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.8137,
+    "k": "U35",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Non",
+    "pc": 0.5494,
+    "k": "BN",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-0  ·  0-1",
+    "pc": 0.3734,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.5978,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5416,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.5013,
+    "k": "",
+    "c": 0,
+    "e": false
+   }
+  ],
+  "a": {
+   "texte": "Les deux équipes ont une forme proche. Parma encaisse souvent. Aucune équipe ne se détache : match indécis.",
+   "conf": "Faible",
+   "comp": [
+    [
+     "Points par match",
+     0.7,
+     1.1
+    ],
+    [
+     "Buts marqués",
+     0.8,
+     0.6
+    ],
+    [
+     "Buts encaissés",
+     2.0,
+     1.2
+    ],
+    [
+     "Tirs cadrés",
+     3.3,
+     3.6
+    ],
+    [
+     "Tous les tirs",
+     11.7,
+     13.6
+    ],
+    [
+     "Corners",
+     3.2,
+     3.8
+    ],
+    [
+     "Cartons",
+     2.3,
+     1.9
+    ]
+   ],
+   "lieu": [
+    "Parma à domicile (10 matchs) : 3 V, 2 N, 5 D",
+    "Venezia FC à l'extérieur (10 matchs) : 0 V, 3 N, 7 D"
+   ],
+   "rang": [
+    "Parma : 20e, 11 points en 16 matchs",
+    "Venezia FC : 19e, 11 points en 16 matchs"
+   ],
+   "face": [
+    "19/01/2025   Parma 1 - 1 Venezia FC",
+    "09/11/2024   Venezia FC 1 - 2 Parma"
+   ],
+   "scenario": [
+    "Buts attendus : 1,2 - 1,1",
+    "Scores les plus probables : 1-1 (13 %) · 1-0 (13 %) · 0-1 (11 %)",
+    "Parma : plus de 2,5 buts dans 7/10 matchs, les deux marquent dans 4/10",
+    "Venezia FC : plus de 2,5 buts dans 4/10 matchs, les deux marquent dans 3/10"
+   ],
+   "vigil": [
+    "Match très indécis : prudence",
+    "Blessés, suspendus et compositions : non pris en compte par le calcul"
+   ]
+  },
+  "ld": "https://crests.football-data.org/112.png",
+  "le": "https://crests.football-data.org/454.png"
+ },
+ "558449": {
+  "date": "2027-01-10T14:00:00Z",
+  "ligue": "SA",
+  "dom": "Fiorentina",
+  "ext": "Lecce",
+  "p": [
+   0.5325,
+   0.2457,
+   0.2219
+  ],
+  "fav": {
+   "k": "1X",
+   "n": "Fiorentina ou nul (1X)",
+   "pc": 0.7782,
+   "c": 0,
+   "e": false
+  },
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Fiorentina (1)",
+    "pc": 0.5325,
+    "k": "1",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Double chance",
+    "n": "Fiorentina ou nul (1X)",
+    "pc": 0.7782,
+    "k": "1X",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Buts (seuil 2,5)",
+    "n": "Moins de 2,5 buts",
+    "pc": 0.5154,
+    "k": "U25",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7334,
+    "k": "U35",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5002,
+    "k": "BY",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-0  ·  1-1  ·  2-0",
+    "pc": 0.3367,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4042,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5506,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6086,
+    "k": "",
+    "c": 0,
+    "e": false
+   }
+  ],
+  "a": {
+   "texte": "Les deux équipes ont une forme proche. Fiorentina encaisse souvent. Lecce encaisse souvent. Notre calcul donne l'avantage à Fiorentina.",
+   "conf": "Moyenne",
+   "comp": [
+    [
+     "Points par match",
+     0.8,
+     0.7
+    ],
+    [
+     "Buts marqués",
+     1.4,
+     0.9
+    ],
+    [
+     "Buts encaissés",
+     2.0,
+     2.1
+    ],
+    [
+     "Tirs cadrés",
+     5.7,
+     5.3
+    ],
+    [
+     "Tous les tirs",
+     16.2,
+     14.0
+    ],
+    [
+     "Corners",
+     5.5,
+     5.2
+    ],
+    [
+     "Cartons",
+     2.3,
+     1.9
+    ]
+   ],
+   "lieu": [
+    "Fiorentina à domicile (10 matchs) : 1 V, 5 N, 4 D",
+    "Lecce à l'extérieur (10 matchs) : 5 V, 1 N, 4 D"
+   ],
+   "rang": [
+    "Fiorentina : 17e, 12 points en 16 matchs",
+    "Lecce : 16e, 13 points en 16 matchs"
+   ],
+   "face": [
+    "20/04/2026   Lecce 1 - 1 Fiorentina",
+    "02/11/2025   Fiorentina 0 - 1 Lecce",
+    "28/02/2025   Fiorentina 1 - 0 Lecce",
+    "20/10/2024   Lecce 0 - 6 Fiorentina",
+    "02/02/2024   Lecce 3 - 2 Fiorentina"
+   ],
+   "scenario": [
+    "Buts attendus : 1,6 - 1,0",
+    "Scores les plus probables : 1-0 (12 %) · 1-1 (12 %) · 2-0 (10 %)",
+    "Fiorentina : plus de 2,5 buts dans 8/10 matchs, les deux marquent dans 7/10",
+    "Lecce : plus de 2,5 buts dans 6/10 matchs, les deux marquent dans 5/10"
+   ],
+   "vigil": [
+    "Blessés, suspendus et compositions : non pris en compte par le calcul"
+   ]
+  },
+  "ld": "https://crests.football-data.org/99.png",
+  "le": "https://crests.football-data.org/5890.png"
+ },
+ "565909": {
+  "date": "2027-01-10T14:30:00Z",
+  "ligue": "BL1",
+  "dom": "Bremen",
+  "ext": "Union Berlin",
+  "p": [
+   0.577,
+   0.2182,
+   0.2048
+  ],
+  "fav": {
+   "k": "1X",
+   "n": "Bremen ou nul (1X)",
+   "pc": 0.7952,
+   "c": 0,
+   "e": false
+  },
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Bremen (1)",
+    "pc": 0.577,
+    "k": "1",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Double chance",
+    "n": "Bremen ou nul (1X)",
+    "pc": 0.7952,
+    "k": "1X",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.581,
+    "k": "O25",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.643,
+    "k": "U35",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5639,
+    "k": "BY",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  2-1  ·  1-0",
+    "pc": 0.2963,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4445,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5652,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6007,
+    "k": "",
+    "c": 0,
+    "e": false
+   }
+  ],
+  "a": {
+   "texte": "Bremen est en meilleure forme sur les 10 derniers matchs. Bremen cadre plus de tirs. Bremen encaisse souvent. Union Berlin encaisse souvent. Notre calcul donne l'avantage à Bremen.",
+   "conf": "Moyenne",
+   "comp": [
+    [
+     "Points par match",
+     1.2,
+     0.6
+    ],
+    [
+     "Buts marqués",
+     1.7,
+     0.8
+    ],
+    [
+     "Buts encaissés",
+     1.7,
+     2.0
+    ],
+    [
+     "Tirs cadrés",
+     5.8,
+     3.0
+    ],
+    [
+     "Tous les tirs",
+     15.4,
+     11.1
+    ],
+    [
+     "Corners",
+     3.9,
+     3.5
+    ],
+    [
+     "Cartons",
+     2.0,
+     2.9
+    ]
+   ],
+   "lieu": [
+    "Bremen à domicile (10 matchs) : 5 V, 2 N, 3 D",
+    "Union Berlin à l'extérieur (10 matchs) : 1 V, 1 N, 8 D"
+   ],
+   "rang": [
+    "Bremen : 10e, 19 points en 14 matchs",
+    "Union Berlin : 17e, 7 points en 14 matchs"
+   ],
+   "face": [
+    "08/03/2026   Union Berlin 1 - 4 Bremen",
+    "24/10/2025   Bremen 1 - 0 Union Berlin",
+    "03/05/2025   Union Berlin 2 - 2 Bremen",
+    "21/12/2024   Bremen 4 - 1 Union Berlin",
+    "16/03/2024   Union Berlin 2 - 1 Bremen"
+   ],
+   "scenario": [
+    "Buts attendus : 1,9 - 1,1",
+    "Scores les plus probables : 1-1 (10 %) · 2-1 (10 %) · 1-0 (10 %)",
+    "Bremen : plus de 2,5 buts dans 7/10 matchs, les deux marquent dans 5/10",
+    "Union Berlin : plus de 2,5 buts dans 5/10 matchs, les deux marquent dans 7/10"
+   ],
+   "vigil": [
+    "Blessés, suspendus et compositions : non pris en compte par le calcul"
+   ]
+  },
+  "ld": "https://crests.football-data.org/12.png",
+  "le": "https://crests.football-data.org/28.png"
+ },
+ "564816": {
+  "date": "2027-01-10T15:15:00Z",
+  "ligue": "PD",
+  "dom": "Espanyol",
+  "ext": "Real Betis",
+  "p": [
+   0.3201,
+   0.2511,
+   0.4288
+  ],
+  "fav": {
+   "k": "",
+   "n": "Aucun pari sûr sur ce match",
+   "pc": 0,
+   "c": 0,
+   "e": false
+  },
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.4288,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7489,
+    "k": "12",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5291,
+    "k": "O25",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6933,
+    "k": "U35",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5629,
+    "k": "BY",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  0-1  ·  1-2",
+    "pc": 0.3012,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.4467,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5676,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.7248,
+    "k": "",
+    "c": 0,
+    "e": false
+   }
+  ],
+  "a": {
+   "texte": "Les deux équipes ont une forme proche. Real Betis cadre plus de tirs. Real Betis encaisse souvent. Aucune équipe ne se détache : match indécis.",
+   "conf": "Faible",
+   "comp": [
+    [
+     "Points par match",
+     1.4,
+     1.5
+    ],
+    [
+     "Buts marqués",
+     0.9,
+     2.0
+    ],
+    [
+     "Buts encaissés",
+     0.7,
+     1.8
+    ],
+    [
+     "Tirs cadrés",
+     3.7,
+     5.6
+    ],
+    [
+     "Tous les tirs",
+     11.3,
+     15.0
+    ],
+    [
+     "Corners",
+     5.3,
+     5.6
+    ],
+    [
+     "Cartons",
+     2.8,
+     2.2
+    ]
+   ],
+   "lieu": [
+    "Espanyol à domicile (10 matchs) : 2 V, 5 N, 3 D",
+    "Real Betis à l'extérieur (10 matchs) : 4 V, 3 N, 3 D"
+   ],
+   "rang": [
+    "Espanyol : 10e, 21 points en 17 matchs",
+    "Real Betis : 4e, 31 points en 17 matchs"
+   ],
+   "face": [
+    "04/04/2026   Real Betis 0 - 0 Espanyol",
+    "05/10/2025   Espanyol 1 - 2 Real Betis",
+    "04/05/2025   Espanyol 1 - 2 Real Betis",
+    "29/09/2024   Real Betis 1 - 0 Espanyol",
+    "15/04/2023   Real Betis 3 - 1 Espanyol"
+   ],
+   "scenario": [
+    "Buts attendus : 1,3 - 1,5",
+    "Scores les plus probables : 1-1 (12 %) · 0-1 (9 %) · 1-2 (9 %)",
+    "Espanyol : plus de 2,5 buts dans 2/10 matchs, les deux marquent dans 4/10",
+    "Real Betis : plus de 2,5 buts dans 5/10 matchs, les deux marquent dans 7/10"
+   ],
+   "vigil": [
+    "Match très indécis : prudence",
+    "Blessés, suspendus et compositions : non pris en compte par le calcul"
+   ]
+  },
+  "ld": "https://crests.football-data.org/80.png",
+  "le": "https://crests.football-data.org/90.png"
+ },
+ "564817": {
+  "date": "2027-01-10T15:15:00Z",
+  "ligue": "PD",
+  "dom": "Valencia",
+  "ext": "Málaga",
+  "p": [
+   0.6051,
+   0.217,
+   0.1779
+  ],
+  "fav": {
+   "k": "1X",
+   "n": "Valencia ou nul (1X)",
+   "pc": 0.8221,
+   "c": 0,
+   "e": false
+  },
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Valencia (1)",
+    "pc": 0.6051,
+    "k": "1",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Double chance",
+    "n": "Valencia ou nul (1X)",
+    "pc": 0.8221,
+    "k": "1X",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5457,
+    "k": "O25",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6776,
+    "k": "U35",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5198,
+    "k": "BY",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-0  ·  2-0  ·  1-1",
+    "pc": 0.3187,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Valencia mène",
+    "pc": 0.4952,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5506,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6841,
+    "k": "",
+    "c": 0,
+    "e": false
+   }
+  ],
+  "a": {
+   "texte": "Valencia est en meilleure forme sur les 10 derniers matchs. Málaga cadre plus de tirs. Málaga encaisse souvent. Notre calcul donne l'avantage à Valencia.",
+   "conf": "Élevée",
+   "comp": [
+    [
+     "Points par match",
+     1.3,
+     0.2
+    ],
+    [
+     "Buts marqués",
+     1.1,
+     1.2
+    ],
+    [
+     "Buts encaissés",
+     1.2,
+     3.1
+    ],
+    [
+     "Tirs cadrés",
+     3.0,
+     4.1
+    ],
+    [
+     "Tous les tirs",
+     9.1,
+     12.1
+    ],
+    [
+     "Corners",
+     3.6,
+     4.6
+    ],
+    [
+     "Cartons",
+     3.1,
+     2.5
+    ]
+   ],
+   "lieu": [
+    "Valencia à domicile (10 matchs) : 1 V, 3 N, 6 D",
+    "Málaga à l'extérieur (9 matchs) : 0 V, 2 N, 7 D"
+   ],
+   "rang": [
+    "Valencia : 15e, 17 points en 17 matchs",
+    "Málaga : 20e, 5 points en 17 matchs"
+   ],
+   "face": [],
+   "scenario": [
+    "Buts attendus : 1,9 - 0,9",
+    "Scores les plus probables : 1-0 (11 %) · 2-0 (11 %) · 1-1 (10 %)",
+    "Valencia : plus de 2,5 buts dans 5/10 matchs, les deux marquent dans 4/10",
+    "Málaga : plus de 2,5 buts dans 7/10 matchs, les deux marquent dans 8/10"
+   ],
+   "vigil": [
+    "Blessés, suspendus et compositions : non pris en compte par le calcul"
+   ]
+  },
+  "ld": "https://crests.football-data.org/95.png",
+  "le": "https://crests.football-data.org/84.png"
+ },
+ "565903": {
+  "date": "2027-01-10T16:30:00Z",
+  "ligue": "BL1",
+  "dom": "HSV",
+  "ext": "Leverkusen",
+  "p": [
+   0.2054,
+   0.2084,
+   0.5862
+  ],
+  "fav": {
+   "k": "X2",
+   "n": "Leverkusen ou nul (X2)",
+   "pc": 0.7946,
+   "c": 0,
+   "e": false
+  },
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Leverkusen (2)",
+    "pc": 0.5862,
+    "k": "2",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Double chance",
+    "n": "Leverkusen ou nul (X2)",
+    "pc": 0.7946,
+    "k": "X2",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.6274,
+    "k": "O25",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.5947,
+    "k": "U35",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5995,
+    "k": "BY",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-2  ·  1-1  ·  0-2",
+    "pc": 0.278,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Leverkusen mène",
+    "pc": 0.4568,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5257,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.7524,
+    "k": "",
+    "c": 0,
+    "e": false
+   }
+  ],
+  "a": {
+   "texte": "Leverkusen est en meilleure forme sur les 10 derniers matchs. Leverkusen cadre plus de tirs. HSV encaisse souvent. Notre calcul donne l'avantage à Leverkusen.",
+   "conf": "Moyenne",
+   "comp": [
+    [
+     "Points par match",
+     1.4,
+     2.4
+    ],
+    [
+     "Buts marqués",
+     1.2,
+     2.6
+    ],
+    [
+     "Buts encaissés",
+     1.6,
+     1.5
+    ],
+    [
+     "Tirs cadrés",
+     4.1,
+     6.8
+    ],
+    [
+     "Tous les tirs",
+     12.7,
+     18.0
+    ],
+    [
+     "Corners",
+     5.0,
+     6.7
+    ],
+    [
+     "Cartons",
+     2.5,
+     2.1
+    ]
+   ],
+   "lieu": [
+    "HSV à domicile (10 matchs) : 4 V, 3 N, 3 D",
+    "Leverkusen à l'extérieur (10 matchs) : 6 V, 1 N, 3 D"
+   ],
+   "rang": [
+    "HSV : 14e, 17 points en 14 matchs",
+    "Leverkusen : 1e, 31 points en 14 matchs"
+   ],
+   "face": [
+    "16/05/2026   Leverkusen 1 - 1 HSV",
+    "04/03/2026   HSV 0 - 1 Leverkusen"
+   ],
+   "scenario": [
+    "Buts attendus : 1,2 - 2,1",
+    "Scores les plus probables : 1-2 (10 %) · 1-1 (9 %) · 0-2 (9 %)",
+    "HSV : plus de 2,5 buts dans 6/10 matchs, les deux marquent dans 6/10",
+    "Leverkusen : plus de 2,5 buts dans 10/10 matchs, les deux marquent dans 7/10"
+   ],
+   "vigil": [
+    "Blessés, suspendus et compositions : non pris en compte par le calcul"
+   ]
+  },
+  "ld": "https://crests.football-data.org/7.png",
+  "le": "https://crests.football-data.org/3.png"
+ },
+ "558451": {
+  "date": "2027-01-10T17:00:00Z",
+  "ligue": "SA",
+  "dom": "Torino",
+  "ext": "Atalanta",
+  "p": [
+   0.2906,
+   0.2431,
+   0.4663
+  ],
+  "fav": {
+   "k": "",
+   "n": "Aucun pari sûr sur ce match",
+   "pc": 0,
+   "c": 0,
+   "e": false
+  },
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Atalanta (2)",
+    "pc": 0.4663,
+    "k": "2",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7569,
+    "k": "12",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.551,
+    "k": "O25",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6726,
+    "k": "U35",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5742,
+    "k": "BY",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-2  ·  0-1",
+    "pc": 0.299,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.3889,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5772,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.6941,
+    "k": "",
+    "c": 0,
+    "e": false
+   }
+  ],
+  "a": {
+   "texte": "Les deux équipes ont une forme proche. Atalanta cadre plus de tirs. Torino encaisse souvent. Atalanta encaisse souvent. Notre calcul donne l'avantage à Atalanta.",
+   "conf": "Moyenne",
+   "comp": [
+    [
+     "Points par match",
+     1.2,
+     1.4
+    ],
+    [
+     "Buts marqués",
+     1.5,
+     2.2
+    ],
+    [
+     "Buts encaissés",
+     1.6,
+     2.1
+    ],
+    [
+     "Tirs cadrés",
+     4.3,
+     6.5
+    ],
+    [
+     "Tous les tirs",
+     12.2,
+     13.7
+    ],
+    [
+     "Corners",
+     4.3,
+     3.8
+    ],
+    [
+     "Cartons",
+     2.2,
+     1.6
+    ]
+   ],
+   "lieu": [
+    "Torino à domicile (10 matchs) : 4 V, 2 N, 4 D",
+    "Atalanta à l'extérieur (10 matchs) : 3 V, 3 N, 4 D"
+   ],
+   "rang": [
+    "Torino : 11e, 19 points en 16 matchs",
+    "Atalanta : 9e, 23 points en 16 matchs"
+   ],
+   "face": [
+    "10/01/2026   Atalanta 2 - 0 Torino",
+    "21/09/2025   Torino 0 - 3 Atalanta",
+    "01/02/2025   Atalanta 1 - 1 Torino",
+    "25/08/2024   Torino 2 - 1 Atalanta",
+    "26/05/2024   Atalanta 3 - 0 Torino"
+   ],
+   "scenario": [
+    "Buts attendus : 1,2 - 1,6",
+    "Scores les plus probables : 1-1 (11 %) · 1-2 (9 %) · 0-1 (9 %)",
+    "Torino : plus de 2,5 buts dans 6/10 matchs, les deux marquent dans 6/10",
+    "Atalanta : plus de 2,5 buts dans 9/10 matchs, les deux marquent dans 7/10"
+   ],
+   "vigil": [
+    "Blessés, suspendus et compositions : non pris en compte par le calcul"
+   ]
+  },
+  "ld": "https://crests.football-data.org/586.png",
+  "le": "https://crests.football-data.org/102.png"
+ },
+ "564808": {
+  "date": "2027-01-10T17:30:00Z",
+  "ligue": "PD",
+  "dom": "Athletic",
+  "ext": "Villarreal",
+  "p": [
+   0.4057,
+   0.257,
+   0.3373
+  ],
+  "fav": {
+   "k": "",
+   "n": "Aucun pari sûr sur ce match",
+   "pc": 0,
+   "c": 0,
+   "e": false
+  },
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Match indécis : pas de vainqueur conseillé",
+    "pc": 0.4057,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.743,
+    "k": "12",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5079,
+    "k": "O25",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.7127,
+    "k": "U35",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5485,
+    "k": "BY",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  1-0  ·  2-1",
+    "pc": 0.3043,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.3949,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.584,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6579,
+    "k": "",
+    "c": 0,
+    "e": false
+   }
+  ],
+  "a": {
+   "texte": "Les deux équipes ont une forme proche. Aucune équipe ne se détache : match indécis.",
+   "conf": "Faible",
+   "comp": [
+    [
+     "Points par match",
+     1.6,
+     1.9
+    ],
+    [
+     "Buts marqués",
+     1.6,
+     1.6
+    ],
+    [
+     "Buts encaissés",
+     1.2,
+     0.9
+    ],
+    [
+     "Tirs cadrés",
+     4.4,
+     4.9
+    ],
+    [
+     "Tous les tirs",
+     16.3,
+     15.6
+    ],
+    [
+     "Corners",
+     6.1,
+     6.2
+    ],
+    [
+     "Cartons",
+     2.4,
+     3.3
+    ]
+   ],
+   "lieu": [
+    "Athletic à domicile (10 matchs) : 4 V, 4 N, 2 D",
+    "Villarreal à l'extérieur (10 matchs) : 4 V, 2 N, 4 D"
+   ],
+   "rang": [
+    "Athletic : 6e, 27 points en 17 matchs",
+    "Villarreal : 7e, 27 points en 17 matchs"
+   ],
+   "face": [
+    "12/04/2026   Athletic 1 - 2 Villarreal",
+    "27/09/2025   Villarreal 1 - 0 Athletic",
+    "06/04/2025   Villarreal 0 - 0 Athletic",
+    "08/12/2024   Athletic 2 - 0 Villarreal",
+    "14/04/2024   Athletic 1 - 1 Villarreal"
+   ],
+   "scenario": [
+    "Buts attendus : 1,4 - 1,3",
+    "Scores les plus probables : 1-1 (12 %) · 1-0 (10 %) · 2-1 (9 %)",
+    "Athletic : plus de 2,5 buts dans 5/10 matchs, les deux marquent dans 7/10",
+    "Villarreal : plus de 2,5 buts dans 5/10 matchs, les deux marquent dans 5/10"
+   ],
+   "vigil": [
+    "Match très indécis : prudence",
+    "Blessés, suspendus et compositions : non pris en compte par le calcul"
+   ]
+  },
+  "ld": "https://crests.football-data.org/77.png",
+  "le": "https://crests.football-data.org/94.png"
+ },
+ "558453": {
+  "date": "2027-01-10T19:45:00Z",
+  "ligue": "SA",
+  "dom": "Inter",
+  "ext": "Juventus",
+  "p": [
+   0.5113,
+   0.2344,
+   0.2543
+  ],
+  "fav": {
+   "k": "",
+   "n": "Aucun pari sûr sur ce match",
+   "pc": 0,
+   "c": 0,
+   "e": false
+  },
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Inter (1)",
+    "pc": 0.5113,
+    "k": "1",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Double chance",
+    "n": "Pas de match nul (12)",
+    "pc": 0.7656,
+    "k": "12",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.5632,
+    "k": "O25",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.6607,
+    "k": "U35",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.573,
+    "k": "BY",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "3 scores probables",
+    "n": "1-1  ·  2-1  ·  1-0",
+    "pc": 0.2997,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Égalité",
+    "pc": 0.3867,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Corners",
+    "n": "Plus de 9,5 corners",
+    "pc": 0.5056,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Cartons",
+    "n": "Moins de 3,5 cartons",
+    "pc": 0.655,
+    "k": "",
+    "c": 0,
+    "e": false
+   }
+  ],
+  "a": {
+   "texte": "Inter est en meilleure forme sur les 10 derniers matchs. Inter cadre plus de tirs. Inter encaisse souvent. Notre calcul donne l'avantage à Inter.",
+   "conf": "Moyenne",
+   "comp": [
+    [
+     "Points par match",
+     2.1,
+     1.6
+    ],
+    [
+     "Buts marqués",
+     3.0,
+     1.8
+    ],
+    [
+     "Buts encaissés",
+     1.7,
+     1.2
+    ],
+    [
+     "Tirs cadrés",
+     6.8,
+     4.6
+    ],
+    [
+     "Tous les tirs",
+     19.2,
+     13.3
+    ],
+    [
+     "Corners",
+     6.0,
+     6.6
+    ],
+    [
+     "Cartons",
+     1.2,
+     1.0
+    ]
+   ],
+   "lieu": [
+    "Inter à domicile (10 matchs) : 8 V, 2 N, 0 D",
+    "Juventus à l'extérieur (10 matchs) : 4 V, 3 N, 3 D"
+   ],
+   "rang": [
+    "Inter : 2e, 37 points en 16 matchs",
+    "Juventus : 6e, 27 points en 16 matchs"
+   ],
+   "face": [
+    "14/02/2026   Inter 3 - 2 Juventus",
+    "13/09/2025   Juventus 4 - 3 Inter",
+    "16/02/2025   Juventus 1 - 0 Inter",
+    "27/10/2024   Inter 4 - 4 Juventus",
+    "04/02/2024   Inter 1 - 0 Juventus"
+   ],
+   "scenario": [
+    "Buts attendus : 1,8 - 1,2",
+    "Scores les plus probables : 1-1 (11 %) · 2-1 (10 %) · 1-0 (9 %)",
+    "Inter : plus de 2,5 buts dans 8/10 matchs, les deux marquent dans 7/10",
+    "Juventus : plus de 2,5 buts dans 7/10 matchs, les deux marquent dans 2/10"
+   ],
+   "vigil": [
+    "Blessés, suspendus et compositions : non pris en compte par le calcul"
+   ]
+  },
+  "ld": "https://crests.football-data.org/108.png",
+  "le": "https://crests.football-data.org/109.png"
+ },
+ "564811": {
+  "date": "2027-01-10T20:00:00Z",
+  "ligue": "PD",
+  "dom": "Osasuna",
+  "ext": "Barça",
+  "p": [
+   0.0891,
+   0.141,
+   0.7699
+  ],
+  "fav": {
+   "k": "X2",
+   "n": "Barça ou nul (X2)",
+   "pc": 0.9109,
+   "c": 0,
+   "e": false
+  },
+  "choix": [
+   {
+    "m": "Résultat 1X2",
+    "n": "Victoire Barça (2)",
+    "pc": 0.7699,
+    "k": "2",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Double chance",
+    "n": "Barça ou nul (X2)",
+    "pc": 0.9109,
+    "k": "X2",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Plus de buts",
+    "n": "Plus de 2,5 buts",
+    "pc": 0.6894,
+    "k": "O25",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Moins de buts",
+    "n": "Moins de 3,5 buts",
+    "pc": 0.5246,
+    "k": "U35",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Les deux équipes marquent",
+    "n": "Oui",
+    "pc": 0.5288,
+    "k": "BY",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "3 scores probables",
+    "n": "0-2  ·  0-3  ·  1-2",
+    "pc": 0.2899,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Mi-temps",
+    "n": "Barça mène",
+    "pc": 0.5019,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Corners",
+    "n": "Moins de 9,5 corners",
+    "pc": 0.5332,
+    "k": "",
+    "c": 0,
+    "e": false
+   },
+   {
+    "m": "Cartons",
+    "n": "Plus de 3,5 cartons",
+    "pc": 0.6257,
+    "k": "",
+    "c": 0,
+    "e": false
+   }
+  ],
+  "a": {
+   "texte": "Barça est en meilleure forme sur les 10 derniers matchs. Barça cadre plus de tirs. Osasuna encaisse souvent. Notre calcul donne l'avantage à Barça.",
+   "conf": "Élevée",
+   "comp": [
+    [
+     "Points par match",
+     1.1,
+     2.7
+    ],
+    [
+     "Buts marqués",
+     1.1,
+     3.7
+    ],
+    [
+     "Buts encaissés",
+     1.9,
+     1.1
+    ],
+    [
+     "Tirs cadrés",
+     3.8,
+     8.0
+    ],
+    [
+     "Tous les tirs",
+     12.6,
+     19.6
+    ],
+    [
+     "Corners",
+     3.6,
+     5.2
+    ],
+    [
+     "Cartons",
+     3.1,
+     1.8
+    ]
+   ],
+   "lieu": [
+    "Osasuna à domicile (10 matchs) : 4 V, 3 N, 3 D",
+    "Barça à l'extérieur (10 matchs) : 8 V, 0 N, 2 D"
+   ],
+   "rang": [
+    "Osasuna : 14e, 19 points en 17 matchs",
+    "Barça : 1e, 51 points en 18 matchs"
+   ],
+   "face": [
+    "02/05/2026   Osasuna 1 - 2 Barça",
+    "13/12/2025   Barça 2 - 0 Osasuna",
+    "27/03/2025   Barça 3 - 0 Osasuna",
+    "28/09/2024   Osasuna 4 - 2 Barça",
+    "31/01/2024   Barça 1 - 0 Osasuna"
+   ],
+   "scenario": [
+    "Buts attendus : 0,8 - 2,7",
+    "Scores les plus probables : 0-2 (11 %) · 0-3 (10 %) · 1-2 (9 %)",
+    "Osasuna : plus de 2,5 buts dans 4/10 matchs, les deux marquent dans 5/10",
+    "Barça : plus de 2,5 buts dans 10/10 matchs, les deux marquent dans 8/10"
+   ],
+   "vigil": [
+    "Blessés, suspendus et compositions : non pris en compte par le calcul"
+   ]
+  },
+  "ld": "https://crests.football-data.org/79.png",
+  "le": "https://crests.football-data.org/81.png"
  }
 }
